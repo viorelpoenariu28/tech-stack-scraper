@@ -91,11 +91,30 @@ def detect_dict(site, key):
                     found[tech_name] = proof
     return found
 
+def apply_implies(found):
+    changed = True
+
+    while changed:
+        changed = False
+
+        for tech_name in list(found):
+            rule = technologies.get(tech_name, {})
+
+            for implied in as_list(rule.get('implies', [])):
+                implied_name, tags = split_pattern(implied)
+
+                if implied_name not in found:
+                    found[implied_name] = f'implied by {tech_name}'
+                    changed = True
+
+    return found
+
 all_results = {}
 for domain, site in raw.items():
     if 'error' in site:
         continue
-    all_results[domain] = detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta') | detect_dict(site, 'cookies') | detect_html(site)
+    found = detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta') | detect_dict(site, 'cookies') | detect_html(site)
+    all_results[domain] = apply_implies(found)
 
 cu_cookies = [d for d, v in raw.items() if v.get('cookies')]
 print(len(cu_cookies))
