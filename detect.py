@@ -42,6 +42,22 @@ def detect_scripts(site):
                     found[tech_name] = src
     return found
 
+def detect_html(site):
+    found = {}
+    for tech_name, rule in technologies.items():
+        if 'html' not in rule:
+            continue
+        for pattern in as_list(rule['html']):
+            regex, tags = split_pattern(pattern)
+
+            try:
+                m = re.search(regex, site['html'], re.IGNORECASE)
+            except re.error:
+                continue
+            if m:
+                found[tech_name] = 'html: ' + m.group(0)[:150]
+    return found
+
 def detect_dict(site, key):
     found = {}
     site_dict = {}
@@ -79,7 +95,7 @@ all_results = {}
 for domain, site in raw.items():
     if 'error' in site:
         continue
-    all_results[domain] = detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta') | detect_dict(site, 'cookies')
+    all_results[domain] = detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta') | detect_dict(site, 'cookies') | detect_html(site)
 
 cu_cookies = [d for d, v in raw.items() if v.get('cookies')]
 print(len(cu_cookies))
