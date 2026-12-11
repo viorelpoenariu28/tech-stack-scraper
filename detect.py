@@ -42,43 +42,44 @@ def detect_scripts(site):
                     found[tech_name] = src
     return found
 
-def detect_headers(site):
+def detect_dict(site, key):
     found = {}
-    site_headers = {}
-    for name, value in site['headers'].items():
-        site_headers[name.lower()] = value
+    site_dict = {}
+    for name, value in site[key].items():
+        site_dict[name.lower()] = value
 
     for tech_name, rule in technologies.items():
-        if 'headers' not in rule:
+        if key not in rule:
             continue
 
-        for header_name, pattern in rule['headers'].items():
-            header_name = header_name.lower()
+        for dict_name, pattern in rule[key].items():
+            dict_name = dict_name.lower()
 
-            if header_name not in site_headers:
+            if dict_name not in site_dict:
                 continue
 
-            value = site_headers[header_name]
-            regex, tags = split_pattern(pattern)
-            proof = f'header {header_name}: {value}'
+            value = site_dict[dict_name]
+            for p in as_list(pattern):
+                regex, tags = split_pattern(p)
+                proof = f'{key} {dict_name}: {value}'
 
-            if regex == '':
-                found[tech_name] = proof
-                continue
+                if regex == '':
+                    found[tech_name] = proof
+                    continue
 
-            try:
-                m = re.search(regex, value, re.IGNORECASE)
-            except re.error:
-                continue
-            if m:
-                found[tech_name] = proof
+                try:
+                    m = re.search(regex, value, re.IGNORECASE)
+                except re.error:
+                    continue
+                if m:
+                    found[tech_name] = proof
     return found
 
 all_results = {}
 for domain, site in raw.items():
     if 'error' in site:
         continue
-    all_results[domain] = detect_scripts(site) | detect_headers(site)
+    all_results[domain] = detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta') | detect_dict(site, 'cookies')
 
 cu_cookies = [d for d, v in raw.items() if v.get('cookies')]
 print(len(cu_cookies))
@@ -93,6 +94,6 @@ print(len(unique_technologies))
 
 
 print(len(all_results))
-print(all_results['https://avocatalinamanciu.ro/'])
+print(all_results['avocatalinamanciu.ro'])
 print(technologies['WordPress']['headers'])
-print(raw['https://somalidisablesupport.com/']['headers'])
+print(raw['somalidisablesupport.com']['headers'])
