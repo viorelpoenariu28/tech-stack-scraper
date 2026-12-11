@@ -80,6 +80,10 @@ for domain, site in raw.items():
         continue
     all_results[domain] = detect_scripts(site) | detect_headers(site)
 
+cu_cookies = [d for d, v in raw.items() if v.get('cookies')]
+print(len(cu_cookies))
+print(raw[cu_cookies[0]]['cookies'])
+
 unique_technologies = set()
 for domain in all_results:
     techs = all_results[domain]
@@ -87,7 +91,7 @@ for domain in all_results:
         unique_technologies.add(tech_name)
 print(len(unique_technologies))
 
-print(detect_headers(raw['https://somalidisablesupport.com/']))
+
 print(len(all_results))
 print(all_results['https://avocatalinamanciu.ro/'])
 print(technologies['WordPress']['headers'])

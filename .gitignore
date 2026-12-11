@@ -1,0 +1,4 @@
+output/raw.json
+.venv/
+__pycache__/
+.idea/
