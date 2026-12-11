@@ -19,12 +19,12 @@ def as_list(value):
         return [value]
     return value
 
+
 def split_pattern(pattern):
     parts = pattern.split('\\;')
     regex = parts[0]
     tags = parts[1:]
     return regex, tags
-
 
 def detect_scripts(site):
     found = {}
@@ -42,12 +42,43 @@ def detect_scripts(site):
                     found[tech_name] = src
     return found
 
+def detect_headers(site):
+    found = {}
+    site_headers = {}
+    for name, value in site['headers'].items():
+        site_headers[name.lower()] = value
+
+    for tech_name, rule in technologies.items():
+        if 'headers' not in rule:
+            continue
+
+        for header_name, pattern in rule['headers'].items():
+            header_name = header_name.lower()
+
+            if header_name not in site_headers:
+                continue
+
+            value = site_headers[header_name]
+            regex, tags = split_pattern(pattern)
+            proof = f'header {header_name}: {value}'
+
+            if regex == '':
+                found[tech_name] = proof
+                continue
+
+            try:
+                m = re.search(regex, value, re.IGNORECASE)
+            except re.error:
+                continue
+            if m:
+                found[tech_name] = proof
+    return found
 
 all_results = {}
 for domain, site in raw.items():
     if 'error' in site:
         continue
-    all_results[domain] = detect_scripts(site)
+    all_results[domain] = detect_scripts(site) | detect_headers(site)
 
 unique_technologies = set()
 for domain in all_results:
@@ -56,10 +87,8 @@ for domain in all_results:
         unique_technologies.add(tech_name)
 print(len(unique_technologies))
 
-found = {}
-
-
-
-print(found)
+print(detect_headers(raw['https://somalidisablesupport.com/']))
 print(len(all_results))
 print(all_results['https://avocatalinamanciu.ro/'])
+print(technologies['WordPress']['headers'])
+print(raw['https://somalidisablesupport.com/']['headers'])
