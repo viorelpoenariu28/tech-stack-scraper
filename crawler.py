@@ -8,6 +8,7 @@ df = pd.read_parquet('domains.parquet')
 print(df.columns)
 domains =df['root_domain'].tolist()
 urls = ['https://' + d for d in domains]
+VARIANTS = ['https://{}', 'https://www.{}', 'http://{}']
 
 class VioSpider(scrapy.Spider):
     name = 'VioSpider'
@@ -15,19 +16,31 @@ class VioSpider(scrapy.Spider):
     async def start(self):
         for domain in domains:
             yield scrapy.Request(
-                url='https://' + domain,
+                url=VARIANTS[0].format(domain),
                 callback=self.parse,
                 errback=self.handle_error,
-                cb_kwargs={'domain': domain},
+                cb_kwargs={'domain': domain, 'attempt': 0},
             )
 
     def handle_error(self, failure):
         domain = failure.request.cb_kwargs['domain']
-        results[domain] = {
-            'error' : repr(failure.value)
-        }
+        attempt = failure.request.cb_kwargs['attempt']
 
-    def parse(self, response, domain) :
+        # dacă mai am variante de încercat, trimit următoarea
+        if attempt + 1 < len(VARIANTS):
+            next_url = VARIANTS[attempt + 1].format(domain)
+            yield scrapy.Request(
+                url=next_url,
+                callback=self.parse,
+                errback=self.handle_error,
+                cb_kwargs={'domain': domain, 'attempt': attempt + 1},
+                dont_filter=True,
+            )
+        # altfel, am epuizat variantele: salvez eroarea
+        else:
+            results[domain] = {'error': repr(failure.value)}
+
+    def parse(self, response, domain, attempt) :
         generator = response.css('meta[name="generator"]::attr(content)').get()
         scripts = response.css('script::attr(src)').getall()
         links = response.css('link::attr(href)').getall()

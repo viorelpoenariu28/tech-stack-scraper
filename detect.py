@@ -127,8 +127,11 @@ for domain in all_results:
         unique_technologies.add(tech_name)
 print(len(unique_technologies))
 
+with open('output/technologies.json', 'w', encoding='utf-8') as f:
+    json.dump(sorted(unique_technologies), f, indent=2, ensure_ascii=False)
 
 print(len(all_results))
 print(all_results['avocatalinamanciu.ro'])
 print(technologies['WordPress']['headers'])
 print(raw['somalidisablesupport.com']['headers'])
+print(sum(1 for v in raw.values() if 'error' in v))
