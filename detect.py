@@ -30,20 +30,20 @@ def get_version(m, tags):
                 return None
     return None
 
-def detect_scripts(site):
+def detect_list(site, data_key, rule_key):
     found = {}
     for tech_name, rule in technologies.items():
-        if 'scriptSrc' not in rule:
+        if rule_key not in rule:
             continue
-        for pattern in as_list(rule['scriptSrc']):
+        for pattern in as_list(rule[rule_key]):
             regex, tags = split_pattern(pattern)
-            for src in site['scripts']:
+            for src in site[data_key]:
                 try:
                     m = re.search(regex, src, re.IGNORECASE)
                 except re.error:
                     continue
                 if m:
-                    found[tech_name] = {'proof': src, 'version': get_version(m, tags)}
+                    found[tech_name] = {'proof': f'{rule_key}: {src}', 'version': get_version(m, tags)}
     return found
 
 def detect_html(site):
@@ -146,13 +146,18 @@ for domain, site in raw.items():
     if 'error' in site:
         continue
 
-    sources = [detect_scripts(site), detect_dict(site, 'headers'), detect_dict(site, 'meta'),
+    sources = [detect_list(site, 'scripts', 'scriptSrc'),
+               detect_list({'urls': [site['final_url']]}, 'urls', 'url'),
+               detect_dict(site, 'headers'), detect_dict(site, 'meta'),
                detect_dict(site, 'cookies'), detect_html(site)]
     browser_site = browser_data.get(domain)
     if browser_site and 'error' not in browser_site:
-        sources.append(detect_dict(browser_site, 'js'))
-        sources.append(detect_scripts({'scripts': browser_site['requests']}))
-        sources.append(detect_html({'html': browser_site['html']}))
+        sources.extend([
+            detect_dict(browser_site, 'js'),
+            detect_list(browser_site, 'requests', 'scriptSrc'),
+            detect_list(browser_site, 'requests', 'xhr'),
+            detect_html({'html': browser_site['html']}),
+        ])
 
     found = merge(*sources)
     all_results[domain] = apply_implies(found)
