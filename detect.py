@@ -20,6 +20,16 @@ def split_pattern(pattern):
     tags = parts[1:]
     return regex, tags
 
+def get_version(m, tags):
+    for tag in tags:
+        if tag.startswith('version:'):
+            template = tag[len('version:'):]
+            try:
+                return m.expand(template)
+            except (re.error, IndexError):
+                return None
+    return None
+
 def detect_scripts(site):
     found = {}
     for tech_name, rule in technologies.items():
@@ -33,7 +43,7 @@ def detect_scripts(site):
                 except re.error:
                     continue
                 if m:
-                    found[tech_name] = src
+                    found[tech_name] = {'proof': src, 'version': get_version(m, tags)}
     return found
 
 def detect_html(site):
@@ -49,7 +59,7 @@ def detect_html(site):
             except re.error:
                 continue
             if m:
-                found[tech_name] = 'html: ' + m.group(0)[:150]
+                found[tech_name] = {'proof': 'html: ' + m.group(0)[:150], 'version': get_version(m, tags)}
     return found
 
 def detect_dict(site, key):
@@ -74,7 +84,7 @@ def detect_dict(site, key):
                 proof = f'{key} {dict_name}: {value}'
 
                 if regex == '':
-                    found[tech_name] = proof
+                    found[tech_name] = {'proof': proof, 'version': None}
                     continue
 
                 try:
@@ -82,7 +92,7 @@ def detect_dict(site, key):
                 except re.error:
                     continue
                 if m:
-                    found[tech_name] = proof
+                    found[tech_name] = {'proof': proof, 'version': get_version(m, tags)}
     return found
 
 def apply_implies(found):
@@ -98,43 +108,61 @@ def apply_implies(found):
                 implied_name, tags = split_pattern(implied)
 
                 if implied_name not in found:
-                    found[implied_name] = f'implied by {tech_name}'
+                    found[implied_name] = {'evidence': [f'implied by {tech_name}'], 'versions': []}
                     changed = True
 
     return found
 
+canonical = {}
+
+def merge(*sources):
+    merged = {}
+    for source in sources:
+        for tech_name, item in source.items():
+            key = tech_name.lower()
+            if key not in canonical:
+                canonical[key] = tech_name
+            name = canonical[key]
+
+            if name not in merged:
+                merged[name] = {'evidence': [], 'versions': []}
+
+            proof = item['proof']
+            version = item['version']
+
+            if proof not in merged[name]['evidence']:
+                merged[name]['evidence'].append(proof)
+
+            if version and version not in merged[name]['versions']:
+                merged[name]['versions'].append(version)
+    return merged
+
+
 with open('output/browser.json', encoding='utf-8') as f:
     browser_data = json.load(f)
-
-print(sum(1 for v in browser_data.values() if 'error' in v))
-print(browser_data['avocatalinamanciu.ro'])
 
 all_results = {}
 for domain, site in raw.items():
     if 'error' in site:
         continue
 
-    found = (detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta')
-             | detect_dict(site, 'cookies') | detect_html(site))
-
+    sources = [detect_scripts(site), detect_dict(site, 'headers'), detect_dict(site, 'meta'),
+               detect_dict(site, 'cookies'), detect_html(site)]
     browser_site = browser_data.get(domain)
     if browser_site and 'error' not in browser_site:
-        found = found | detect_dict(browser_site, 'js') \
-                      | detect_scripts({'scripts': browser_site['requests']}) \
-                      | detect_html({'html': browser_site['html']})
+        sources.append(detect_dict(browser_site, 'js'))
+        sources.append(detect_scripts({'scripts': browser_site['requests']}))
+        sources.append(detect_html({'html': browser_site['html']}))
 
+    found = merge(*sources)
     all_results[domain] = apply_implies(found)
-
-cu_cookies = [d for d, v in raw.items() if v.get('cookies')]
-print(len(cu_cookies))
-print(raw[cu_cookies[0]]['cookies'])
 
 unique_technologies = set()
 for domain in all_results:
     techs = all_results[domain]
     for tech_name in techs:
+
         unique_technologies.add(tech_name)
-print(len(unique_technologies))
 
 with open('output/technologies.json', 'w', encoding='utf-8') as f:
     json.dump(all_results, f, indent=2, ensure_ascii=False)
@@ -142,8 +170,9 @@ with open('output/technologies.json', 'w', encoding='utf-8') as f:
 with open('output/unique_technologies.json', 'w', encoding='utf-8') as f:
     json.dump(sorted(unique_technologies), f, indent=2, ensure_ascii=False)
 
-print(len(all_results))
-print(all_results['avocatalinamanciu.ro'])
-print(technologies['WordPress']['headers'])
-print(raw['somalidisablesupport.com']['headers'])
-print(sum(1 for v in raw.values() if 'error' in v))
+print(f"{'-' * 8} Unique techs: {len(unique_technologies)} {'-' * 8}")
+print(f"{'-' * 8} All results: {len(all_results)} {'-' * 8}")
+print(f"{'-' * 8} Elementor {'-' * 8}")
+print(all_results['avocatalinamanciu.ro']['Elementor'])
+print(f"{'-' * 8} jQuery {'-' * 8}")
+print(all_results['avocatalinamanciu.ro']['jQuery'])
