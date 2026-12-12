@@ -1,4 +1,5 @@
 output/raw.json
+output/browser.json
 .venv/
 __pycache__/
 .idea/

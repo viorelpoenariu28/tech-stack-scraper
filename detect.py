@@ -1,18 +1,12 @@
 import json
-import glob
 import re
+from rules import load_technologies
 
-technologies ={}
-for path in glob.glob('webappanalyzer/src/technologies/*.json'):
-    with open(path, encoding='utf-8') as f:
-        data=json.load(f)
-    technologies.update(data)
+technologies = load_technologies()
 
-print(len(technologies))
-print(technologies['WordPress']['scriptSrc'])
-
-with open('output/raw.json', encoding ='utf-8') as f:
+with open('output/raw.json', encoding='utf-8') as f:
     raw = json.load(f)
+
 
 def as_list(value):
     if isinstance(value, str):
@@ -109,11 +103,26 @@ def apply_implies(found):
 
     return found
 
+with open('output/browser.json', encoding='utf-8') as f:
+    browser_data = json.load(f)
+
+print(sum(1 for v in browser_data.values() if 'error' in v))
+print(browser_data['avocatalinamanciu.ro'])
+
 all_results = {}
 for domain, site in raw.items():
     if 'error' in site:
         continue
-    found = detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta') | detect_dict(site, 'cookies') | detect_html(site)
+
+    found = (detect_scripts(site) | detect_dict(site, 'headers') | detect_dict(site, 'meta')
+             | detect_dict(site, 'cookies') | detect_html(site))
+
+    browser_site = browser_data.get(domain)
+    if browser_site and 'error' not in browser_site:
+        found = found | detect_dict(browser_site, 'js') \
+                      | detect_scripts({'scripts': browser_site['requests']}) \
+                      | detect_html({'html': browser_site['html']})
+
     all_results[domain] = apply_implies(found)
 
 cu_cookies = [d for d, v in raw.items() if v.get('cookies')]
@@ -128,6 +137,9 @@ for domain in all_results:
 print(len(unique_technologies))
 
 with open('output/technologies.json', 'w', encoding='utf-8') as f:
+    json.dump(all_results, f, indent=2, ensure_ascii=False)
+
+with open('output/unique_technologies.json', 'w', encoding='utf-8') as f:
     json.dump(sorted(unique_technologies), f, indent=2, ensure_ascii=False)
 
 print(len(all_results))
