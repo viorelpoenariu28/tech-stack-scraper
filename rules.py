@@ -7,3 +7,8 @@ def load_technologies():
         with open(path, encoding='utf-8') as f:
             technologies.update(json.load(f))
     return technologies
+
+def as_list(value):
+    if isinstance(value, str):
+        return [value]
+    return value

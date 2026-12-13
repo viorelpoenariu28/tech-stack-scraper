@@ -1,0 +1,3123 @@
+{
+  "jcmobilecigars.com": {},
+  "somalidisablesupport.com": {
+    "MX": [
+      "0 mail.somalidisablesupport.com."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:198.57.247.179 a mx include:websitewelcome.com ~all\""
+    ],
+    "NS": [
+      "ns6429.hostgator.com.",
+      "ns6430.hostgator.com."
+    ],
+    "SOA": [
+      "ns6429.hostgator.com. root.gator3215.hostgator.com. 2026112601 86400 7200 3600000 86400"
+    ]
+  },
+  "yourfamilylines.com": {
+    "MX": [
+      "10 mailstore1.secureserver.net.",
+      "0 smtp.secureserver.net."
+    ],
+    "NS": [
+      "ns62.domaincontrol.com.",
+      "ns61.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns61.domaincontrol.com. dns.jomax.net. 2024061100 28800 7200 604800 3600"
+    ]
+  },
+  "szentkristofudvarhaz.hu": {
+    "MX": [
+      "10 mail.szentkristofudvarhaz.hu."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:81.0.107.178 +a +mx +ip4:81.0.107.178 +ip4:212.108.234.126 ~all\""
+    ],
+    "NS": [
+      "cpns1.versanus.eu.",
+      "cpns2.versanus.eu.",
+      "cpns3.versanus.eu."
+    ],
+    "SOA": [
+      "cpns1.versanus.eu. cpanel.versanus.eu. 2026110701 3600 1800 1209600 86400"
+    ]
+  },
+  "disneystore.com": {
+    "MX": [
+      "10 generalsmtp.disney.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:mail.zendesk.com ip4:148.163.134.87 ip4:148.163.138.87 ip4:148.163.138.88 ip4:148.163.134.88 a:production.na01.disney.demandware.net a:production.na02.disney.demandware.net -all\"",
+      "\"google-site-verification=yeU86k6wLIldb0Ln3PZhCMH3n72CvTgoYVCDMmznvMI\"",
+      "\"google-site-verification=fWV_iM8ZnnjiTXviV9IqGyxXEWp1lVzHuVcLeSZvN-k\"",
+      "\"google-site-verification=r1QHoxvtDi6u9fXfCi9mFCIK65D0TU035nvjukb26_8\"",
+      "\"b9x36knvnxr2jzjm8t4bdv47j7fdb841\"",
+      "\"sfcc_verification_bdfj=5cfe2de88702f274c2ade59a2f592bee29ce8130a9cb5696de2d9542abb8b998\"",
+      "\"google-site-verification=OFD-J6sAQRUIsm4CLD1GkQQCRrrjuBOE4CYPCoh5T6U\"",
+      "\"google-site-verification=0doPlrNHhbVycKlOWMAfw3FldafIVefGHdCWu7_G6ik\""
+    ],
+    "NS": [
+      "a18-64.akam.net.",
+      "a28-65.akam.net.",
+      "a9-66.akam.net.",
+      "a12-66.akam.net.",
+      "a13-67.akam.net.",
+      "a1-127.akam.net."
+    ],
+    "SOA": [
+      "a1-127.akam.net. hostmaster.disneystore.com. 2020073172 3600 600 604800 300"
+    ]
+  },
+  "chavchavadze-m2-41-tbilisi.booked.net": {},
+  "trs-energycontrol.de": {
+    "MX": [
+      "10 kalium.selfhost.de."
+    ],
+    "NS": [
+      "ns12.wixdns.net.",
+      "ns13.wixdns.net."
+    ],
+    "SOA": [
+      "ns12.wixdns.net. support.wix.com. 2023111410 10800 3600 1209600 3600"
+    ]
+  },
+  "xn--kleoghvidevareservice-qfc.dk": {
+    "MX": [
+      "0 mail.xn--kleoghvidevareservice-qfc.dk."
+    ],
+    "NS": [
+      "secondary.infoserv.dk.",
+      "primary.infoserv.dk."
+    ],
+    "SOA": [
+      "primary.infoserv.dk. admin.infoserv. 202108306 900 300 3600 900"
+    ]
+  },
+  "gogroupauto.com": {
+    "TXT": [
+      "\"google-site-verification=Y3L7uuQciXZsiC1C3q0QVNyvfsBUp9sIkXrgz3THofQ\""
+    ],
+    "NS": [
+      "ns43.domaincontrol.com.",
+      "ns44.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns43.domaincontrol.com. dns.jomax.net. 2023010400 28800 7200 604800 600"
+    ]
+  },
+  "231selfstorage.com": {
+    "NS": [
+      "ns16.domaincontrol.com.",
+      "ns15.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns15.domaincontrol.com. dns.jomax.net. 2024070902 28800 7200 604800 600"
+    ]
+  },
+  "globalrn.com": {
+    "MX": [
+      "5 alt2.aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com."
+    ],
+    "NS": [
+      "carl.ns.cloudflare.com.",
+      "alina.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "alina.ns.cloudflare.com. dns.cloudflare.com. 2421223484 10000 2400 604800 1800"
+    ]
+  },
+  "cytofastmed.com": {
+    "MX": [
+      "10 mail.cytofastmed.com."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx ip4:45.89.237.189 ip6:2a01:4ac0:2:2:216:3eff:fe0e:956e ~all\""
+    ],
+    "NS": [
+      "ns1.server-45-89-237-189.da.direct.",
+      "ns2.server-45-89-237-189.da.direct."
+    ],
+    "SOA": [
+      "ns1.server-45-89-237-189.da.direct. hostmaster.cytofastmed.com. 2026120905 3600 3600 1209600 1800"
+    ]
+  },
+  "5starremoval.weebly.com": {},
+  "coenzwezerijnen.nu": {
+    "MX": [
+      "10 mail.coenzwezerijnen.nu."
+    ],
+    "NS": [
+      "ns2.openprovider.be.",
+      "ns1.openprovider.nl.",
+      "ns3.openprovider.eu."
+    ],
+    "SOA": [
+      "ns1.openprovider.nl. dns.openprovider.eu. 2021110301 10800 3600 604800 3600"
+    ]
+  },
+  "gutendorf.ru": {
+    "MX": [
+      "10 mx.yandex.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.timeweb.ru include:_spf.yandex.net ~all\""
+    ],
+    "NS": [
+      "ns3.timeweb.org.",
+      "ns2.timeweb.ru.",
+      "ns1.timeweb.ru.",
+      "ns4.timeweb.org."
+    ],
+    "SOA": [
+      "ns1.timeweb.ru. dns.timeweb.ru. 2025092502 28800 7200 259200 300"
+    ]
+  },
+  "katesworldtravel.com": {
+    "MX": [
+      "1 aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"mailerlite-domain-verification=b9e5f17cc1d2064deb3a7adc0f4f2bf8fc9101a4\"",
+      "\"mailerlite-domain-verification=0e15cfeaea24ee836619669ca38923d823611e3f\"",
+      "\"v=spf1 a mx include:_spf.mlsend.com include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "ns1.bluehost.com.",
+      "ns2.bluehost.com."
+    ],
+    "SOA": [
+      "NS1.BLUEHOST.com. root.BLUEHOST.com. 126072409 10800 3600 604800 3600"
+    ]
+  },
+  "3xd.co.uk": {
+    "MX": [
+      "0 3xd-co-uk.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx +ip4:91.109.112.102 +include:_spf.google.com +include:servers.mcsv.net include:spf.protection.outlook.com ~all\"",
+      "\"MS=ms11808142\"",
+      "\"apple-domain-verification=hdh9L62f0A1VWjyh\"",
+      "\"BBPC=859\"",
+      "\"MS=ms11356406\"",
+      "\"google-site-verification=hRnF627Q_RYl3Z5wnfRbrUV64W-OqMFGe8QomuNAttw\""
+    ],
+    "NS": [
+      "norah.ns.cloudflare.com.",
+      "phil.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "norah.ns.cloudflare.com. dns.cloudflare.com. 2422228161 10000 2400 604800 1800"
+    ]
+  },
+  "gapconstructionwi.com": {
+    "MX": [
+      "50 alt4.aspmx.l.google.com.",
+      "40 alt3.aspmx.l.google.com.",
+      "20 alt1.aspmx.l.google.com.",
+      "30 alt2.aspmx.l.google.com.",
+      "10 aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=B9q9a6oy6tCEhZWA1EpF1DE7bbuU4wSaaPwI1mQ6-N8\"",
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "ns6.wixdns.net.",
+      "ns7.wixdns.net."
+    ],
+    "SOA": [
+      "ns6.wixdns.net. support.wix.com. 2021102017 10800 3600 1209600 3600"
+    ]
+  },
+  "imgs.co.jp": {
+    "MX": [
+      "10 mx.securemx.jp."
+    ],
+    "TXT": [
+      "\"box-domain-verification=c761677ae0a293188980a8250f7ce2332a47d114aaab7270e093c89878ab86a6\"",
+      "\"v=spf1 include:spf.securemx.jp -all\"",
+      "\"MS=ms64471345\""
+    ],
+    "NS": [
+      "ns-19.awsdns-02.com.",
+      "ns-1385.awsdns-45.org.",
+      "ns-609.awsdns-12.net.",
+      "ns-1968.awsdns-54.co.uk."
+    ],
+    "SOA": [
+      "ns-19.awsdns-02.com. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  },
+  "clotting-guide.online": {
+    "MX": [
+      "10 mail.clotting-guide.online."
+    ],
+    "TXT": [
+      "\"v=spf1 mx include:spf.w4ymail.at -all\""
+    ],
+    "NS": [
+      "ns2.world4you.at.",
+      "ns1.world4you.at."
+    ],
+    "SOA": [
+      "ns1.world4you.at. hostmaster.world4you.com. 2025031834 10800 3600 604800 3600"
+    ]
+  },
+  "38inspect.com": {
+    "MX": [
+      "0 38inspect-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"ca3-e05d69f906744c27a560ace0cdd0027d\"",
+      "\"NETORGFT15219418.onmicrosoft.com\"",
+      "\"v=spf1 include:secureserver.net -all\""
+    ],
+    "NS": [
+      "ns74.domaincontrol.com.",
+      "ns73.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns73.domaincontrol.com. dns.jomax.net. 2026012200 28800 7200 604800 600"
+    ]
+  },
+  "newbeaverborough.org": {
+    "MX": [
+      "10 mail.newbeaverborough.org."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:192.190.220.167 +a +mx -all\""
+    ],
+    "NS": [
+      "ns2.nexcess.net.",
+      "ns1.nexcess.net.",
+      "ns4.nexcess.net.",
+      "ns3.nexcess.net."
+    ],
+    "SOA": [
+      "ns1.nexcess.net. hostmaster.newbeaverborough.org. 1707504916 7200 2048 1048576 2560"
+    ]
+  },
+  "largsbaychiropractic.com.au": {
+    "MX": [
+      "0 largsbaychiropractic-com-au.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"MS=ms55598331\"",
+      "\"v=spf1include:secureserver.net -all\""
+    ],
+    "NS": [
+      "coco.ns.cloudflare.com.",
+      "charles.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "charles.ns.cloudflare.com. dns.cloudflare.com. 2421842081 10000 2400 604800 1800"
+    ]
+  },
+  "rsthealthcare.com": {
+    "MX": [
+      "5 mx1.hostinger.com.",
+      "10 mx2.hostinger.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.mail.hostinger.com ~all\""
+    ],
+    "NS": [
+      "ns1.dns-parking.com.",
+      "ns2.dns-parking.com."
+    ],
+    "SOA": [
+      "ns1.dns-parking.com. dns.hostinger.com. 2026121001 10000 2400 604800 600"
+    ]
+  },
+  "dioxoxigenio.com.br": {
+    "MX": [
+      "5 mx-vip-02.kinghost.net.",
+      "5 mx-vip-01.kinghost.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.kinghost.net -all\""
+    ],
+    "NS": [
+      "ns-1281.awsdns-32.org.",
+      "ns-865.awsdns-44.net.",
+      "ns-7.awsdns-00.com.",
+      "ns-1598.awsdns-07.co.uk."
+    ],
+    "SOA": [
+      "ns-1598.awsdns-07.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  },
+  "doringpoort.com": {
+    "MX": [
+      "10 mail.doringpoort.com."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx include:spf.aserv.co.za ~all\"",
+      "\"2023120415255117hkzmtubae99nxc7u9rf5lzkaslhf41szpsrxg5psjtbt478y\"",
+      "\"mailconf=https://envoy.aserv.co.za/mail/config-v1.1.xml\""
+    ],
+    "NS": [
+      "ns.dns2.co.za.",
+      "ns.dns1.co.za.",
+      "ns.otherdns.net.",
+      "ns.otherdns.com."
+    ],
+    "SOA": [
+      "ns.dns1.co.za. support.afrihost.com. 2023120401 28800 3600 2419200 86400"
+    ]
+  },
+  "fsbwyoming.com": {
+    "MX": [
+      "0 d365405a.ess.barracudanetworks.com.",
+      "10 d365405b.ess.barracudanetworks.com."
+    ],
+    "NS": [
+      "ns17.domaincontrol.com.",
+      "ns18.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns17.domaincontrol.com. dns.jomax.net. 2026091700 28800 7200 604800 600"
+    ]
+  },
+  "msc-manching.de": {
+    "MX": [
+      "10 mx02.goneo.de.",
+      "10 mx01.goneo.de."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.goneo.de ~all\""
+    ],
+    "NS": [
+      "ns1.goneo.de.",
+      "ns2.goneo.de."
+    ],
+    "SOA": [
+      "ns1.goneo.de. hostmaster.goneo.de. 2021030808 10800 3600 604800 300"
+    ]
+  },
+  "sgsextremaratio.it": {
+    "TXT": [
+      "\"v=spf1 +a +mx +ip4:35.214.174.229  include:sgsextremaratio.it.spf.auto.dnssmarthost.net ~all\"",
+      "\"google-site-verification=N2DuGNs1B5NJjsq0J3VsoYa-6QXhsUYVQvRUoqq93Vc\""
+    ],
+    "NS": [
+      "ns2.siteground.net.",
+      "ns1.siteground.net."
+    ],
+    "SOA": [
+      "ns1.siteground.net. root.gnldm1034.siteground.biz. 100212 86400 7200 3600000 86400"
+    ]
+  },
+  "coastwidemechanicalcentralcoast.com.au": {
+    "MX": [
+      "0 mail.coastwidemechanicalcentralcoast.com.au."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx include:spf.hostyourservices.net ~all\""
+    ],
+    "NS": [
+      "ns1.syd4.hostyourservices.net.",
+      "ns2.syd4.hostyourservices.net."
+    ],
+    "SOA": [
+      "ns1.syd4.hostyourservices.net. root.syn312.syd4.hostyourservices.net. 2026120101 86400 7200 3600000 1800"
+    ]
+  },
+  "amourfinder.com": {
+    "MX": [
+      "10 mx1.amourfinder.com.",
+      "10 mx2.amourfinder.com."
+    ],
+    "TXT": [
+      "\"v=spf1 redirect=_spf.emlizer.net\"",
+      "\"spf2.0/pra redirect=_spf2.emlizer.net\""
+    ],
+    "NS": [
+      "ns5.dnsmadeeasy.com.",
+      "ns6.dnsmadeeasy.com.",
+      "ns7.dnsmadeeasy.com.",
+      "dns1.p01.nsone.net."
+    ],
+    "SOA": [
+      "ns5.dnsmadeeasy.com. zxh2t2uzvmxgvuxycf.privacyyes.com. 2026121322 10800 900 604800 86400"
+    ]
+  },
+  "lojatatical.com.br": {
+    "MX": [
+      "10 mx1.emailsrvr.com.",
+      "20 mx2.emailsrvr.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=X6oguFjHVlsfFW1mB2R3clV_YlWcR-DNjtcXmJsX22Q\"",
+      "\"v=spf1 include:_spf.google.com ~all\"",
+      "\"v=spf1 include:emailsrvr.com ~all\"",
+      "\"google-site-verification: google752f4cbd6ff83749.html\""
+    ],
+    "NS": [
+      "jet.ns.gocache.com.br.",
+      "deck.ns.gocache.com.br."
+    ],
+    "SOA": [
+      "deck.ns.gocache.com.br. dns.gocache.com.br. 2026050402 900 2400 604800 86400"
+    ]
+  },
+  "jobresourcecentre.com": {
+    "MX": [
+      "0 jobresourcecentre-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=QhBBy71KlVBVtMEb8gKnAL5uaVBevfyuOOlU5gLZCwU\"",
+      "\"v=spf1 include:spf.protection.outlook.com include:servers.mcsv.net -all\""
+    ],
+    "NS": [
+      "ns47.worldnic.com.",
+      "ns48.worldnic.com."
+    ],
+    "SOA": [
+      "NS47.WORLDNIC.com. namehost.WORLDNIC.com. 125122323 10800 3600 604800 3600"
+    ]
+  },
+  "ferienwohnung-kastell.de": {},
+  "253media.com": {
+    "MX": [
+      "10 alt4.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"asv=1c4b3da1d2a0ddedcbc842b06e95bdd6\"",
+      "\"v=spf1 include:_spf.google.com ~all\"",
+      "\"google-site-verification=CpD6aDPqLwiHXgM5De7PbQXxQASUB1Hf6_gAbX47_-Q\"",
+      "\"one-time-verification=08e3c427-5249-4ce6-91c8-5d50c4943ffa\""
+    ],
+    "NS": [
+      "ns-cloud-b4.googledomains.com.",
+      "ns-cloud-b1.googledomains.com.",
+      "ns-cloud-b2.googledomains.com.",
+      "ns-cloud-b3.googledomains.com."
+    ],
+    "SOA": [
+      "ns-cloud-b1.googledomains.com. cloud-dns-hostmaster.google.com. 17 21600 3600 259200 300"
+    ]
+  },
+  "velvety.eu": {
+    "MX": [
+      "20 mx2-mailcontrol.conova.com.",
+      "30 mx3-mailcontrol.conova.com.",
+      "40 mx4-mailcontrol.conova.com.",
+      "10 mx1-mailcontrol.conova.com."
+    ],
+    "TXT": [
+      "\"MS=ms76688744\"",
+      "\"v=spf1 a mx include:spf.protection.outlook.com include:secure-shield.at ip4:217.196.144.0/24 ip4:94.100.134.200 ip4:80.122.50.194 ip4:159.135.136.4 ip4:159.135.137.168 ip4:159.135.137.175 ip4:159.135.138.235 ip4:159.135.138.236 ip4:159.135.138.237 \" \"ip4:159.135.138.238 ip4:159.135.138.239 ip4:159.135.141.254 ip4:159.135.141.255 -all\""
+    ],
+    "NS": [
+      "ns1.abaton.at.",
+      "ns3.abaton.at.",
+      "ns2.abaton.at."
+    ],
+    "SOA": [
+      "ns1.abaton.at. dns.abaton.at. 2023031508 14400 3600 604800 3600"
+    ]
+  },
+  "doortodoororganics.com": {
+    "NS": [
+      "hassan.ns.cloudflare.com.",
+      "evelyn.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "evelyn.ns.cloudflare.com. dns.cloudflare.com. 2421746138 10000 2400 604800 1800"
+    ]
+  },
+  "kentpropertyrenovations.co.uk": {
+    "MX": [
+      "10 mx01.ionos.co.uk.",
+      "10 mx00.ionos.co.uk."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf-eu.ionos.com ~all\"",
+      "\"google-site-verification=zoAQs16KEFz-xJXS291G7hpK7Y_eVSnSqa9c560u6M8\""
+    ],
+    "NS": [
+      "ns1113.ui-dns.biz.",
+      "ns1113.ui-dns.com.",
+      "ns1113.ui-dns.org.",
+      "ns1113.ui-dns.de."
+    ],
+    "SOA": [
+      "ns1113.ui-dns.org. hostmaster.1and1.co.uk. 2015100505 28800 7200 604800 300"
+    ]
+  },
+  "fisherinvestments.com": {
+    "MX": [
+      "20 mx0a-00160e01.pphosted.com.",
+      "20 mx0b-00160e01.pphosted.com.",
+      "10 mxa-00160e01.gslb.pphosted.com.",
+      "10 mxb-00160e01.gslb.pphosted.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=Lp5uCCj9H8dIMm95JWJmQVIYXWbAftOanIrFw51XOwQ\"",
+      "\"SFMC-39psStONQm7VfrXHEwpN2rw3c-GF7cwcAs5qb_vx\"",
+      "\"00DWK000005SZET=1TBWK0000000Bpt\"",
+      "\"SFMC-FAbPYV0Z654LALhVbgg_fbBACp72yYe-NR1x8-E_\"",
+      "\"00DWD000000a3Af=1TBWD00000004lC\"",
+      "\"v=BIMI1; l=https://www.fisherinvestments.com/-/media/email/pcg/logos/FI_Square.svg; a=;\"",
+      "\"00DWJ0000089ain=1TBWJ0000000CAr\"",
+      "\"00Ddx000004e5Jd=1TBdx000000088t\"",
+      "\"00D1U000000u8x1=1TBa600000001KI\"",
+      "\"SFMC-2Ns-rtQMjXk__k7zXm3HKp20nocpVJ4YPcqjMSWo\"",
+      "\"00D5w000003VCIu=1TBPb00000004Of\"",
+      "\"openai-domain-verification=dv-hbE8ZojDlge4K7vOEUxkOBBd\"",
+      "\"00DU9000008OBNV=1TBU90000000LSf\"",
+      "\"SFMC-pbdWgk-1OrVoi9loHy-OL5rRzFfH3ybc_Bf9jdWT\"",
+      "\"00DO200000FlEA9=1TBO20000000IUs\"",
+      "\"atlassian-domain-verification=sAzz6aapMT5PH2gUl9QcxTSLn3A8QjPhgm7EF2XXX4aulFLJ70vdNThvUDPbdGyC\"",
+      "\"00DVZ0000054L2z=1TBVZ0000000cLR\"",
+      "\"00DWJ000008AI3t=1TBWJ0000000BQ5\"",
+      "\"MS=ms90876895\"",
+      "\"google-site-verification=WCLgSiIai70okbmMw6VTyN9aABaknh_SPWsM9lxwEnU\"",
+      "\"00DWE00000OG6LN=1TBWE0000000Mzp\"",
+      "\"00DOz00000CkIJB=1TBOz0000000Hdd\"",
+      "\"00Ddi00000042WH=1TBdi0000000CVq\"",
+      "\"00Ddq000000CVWH=1TBdq0000000GCs\"",
+      "\"00Ddx000004e5hp=1TBdx00000004je\"",
+      "\"00DOy00000M4akz=1TBOy0000000PWH\"",
+      "\"google-site-verification=WJNezSJexa-m0O4LU2q2D4snVDeco3IoRvCEFrVvCBU\"",
+      "\"SFMC-Z9RtvcNvN2A8d2ZJtL-X8Va0Yl-rDIGpzucgz1JC\"",
+      "\"apple-domain-verification=QFvFu1hO3i4MnUJumsK8eFqo7nLMkpovGXx7DACUli0\"",
+      "\"SFMC-6dl7rrpMlej2UBk8DxKI5Fvr8jmEx1yuEpB2znkn\"",
+      "\"v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com ~all\"",
+      "\"00Dao00001RLvMb=1TBcv0000000I3N\"",
+      "\"knowbe4-site-verification=6487bcc0a3a87f82cfcfd366b949ed06\"",
+      "\"_mq8yh1463w4kdinx6ks66bm1pebfrya\"",
+      "\"apple-domain-verification=23s_rSVobhUB9wG7pNLnPNqozuKoADFctzxTDYLlNjU\"",
+      "\"00DO400000LOWCL=1TBO40000000Qde\""
+    ],
+    "NS": [
+      "a9-66.akam.net.",
+      "a26-67.akam.net.",
+      "a4-64.akam.net.",
+      "a5-65.akam.net.",
+      "a18-66.akam.net.",
+      "a1-159.akam.net."
+    ],
+    "SOA": [
+      "a9-66.akam.net. hostmaster.akamai.com. 2013081844 43200 7200 604800 7200"
+    ]
+  },
+  "rionecontrastanga.net": {
+    "MX": [
+      "0 mail.rionecontrastanga.net."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx ~all\""
+    ],
+    "NS": [
+      "dns4.netsons.net.",
+      "dns2.netsons.net.",
+      "dns1.netsons.net.",
+      "dns3.netsons.net."
+    ],
+    "SOA": [
+      "dns1.netsons.net. admin.netsons.com. 2023060902 3600 2400 604800 3600"
+    ]
+  },
+  "stwannas.com": {
+    "MX": [
+      "50 aspmx3.googlemail.com.",
+      "40 aspmx2.googlemail.com.",
+      "30 alt2.aspmx.l.google.com.",
+      "20 alt1.aspmx.l.google.com.",
+      "10 aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=EjMcCk6dRXTWCQiGjOGWHvHajcaxqaaNcWvL_8YfmX8\"",
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "ns75.domaincontrol.com.",
+      "ns76.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns75.domaincontrol.com. dns.jomax.net. 2026110700 28800 7200 604800 600"
+    ]
+  },
+  "empresasori.com": {
+    "MX": [
+      "1 aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "10 aspmx2.googlemail.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "10 aspmx3.googlemail.com."
+    ],
+    "TXT": [
+      "\"brevo-code:4da45448069aa3ad5c1dcd3b1bf4cb86\""
+    ],
+    "NS": [
+      "ns63.domaincontrol.com.",
+      "ns64.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns63.domaincontrol.com. dns.jomax.net. 2025112900 28800 7200 604800 600"
+    ]
+  },
+  "familybroker.cz": {
+    "TXT": [
+      "\"google-site-verification=xM-kkj9a72ctZeZZJWuNtkWVqMk12k7syYpGTV_2pv4\""
+    ],
+    "NS": [
+      "duke.ns.cloudflare.com.",
+      "maria.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "duke.ns.cloudflare.com. dns.cloudflare.com. 2420864527 10000 2400 604800 1800"
+    ]
+  },
+  "genesisny.net": {
+    "MX": [
+      "30 mx-biz.mail.am0.yahoodns.net.",
+      "20 mx-biz.mail.am0.yahoodns.net."
+    ],
+    "NS": [
+      "ns1.turbify.com.",
+      "ns2.turbify.com."
+    ],
+    "SOA": [
+      "ns1.turbify.com. hostmaster.genesisny.net. 2026021802 10800 3600 604800 3600"
+    ]
+  },
+  "5w.design": {
+    "MX": [
+      "10 eforward3.registrar-servers.com.",
+      "10 eforward2.registrar-servers.com.",
+      "10 eforward1.registrar-servers.com.",
+      "15 eforward4.registrar-servers.com.",
+      "20 eforward5.registrar-servers.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=JYjsjpraexj_LMo6y0bG3-ZJ3jgMSOz37dXjSWL-ANg\"",
+      "\"facebook-domain-verification=7qfm66kyfntijfr7fedfla21pl68i6\"",
+      "\"v=spf1 include:spf.efwd.registrar-servers.com ~all\""
+    ],
+    "NS": [
+      "dns2.registrar-servers.com.",
+      "dns1.registrar-servers.com."
+    ],
+    "SOA": [
+      "dns1.registrar-servers.com. hostmaster.registrar-servers.com. 1797034428 43200 3600 604800 3601"
+    ]
+  },
+  "huberautomotive.com": {
+    "MX": [
+      "10 east.smtp.mx.exch129.serverdata.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_netblocks.mimecast.com include:spf.serverdata.net ~all\""
+    ],
+    "NS": [
+      "ns1.dealer.com.",
+      "ns2.dealer.com."
+    ],
+    "SOA": [
+      "ns1.dealer.com. root.dealer.com. 2013020431 7200 7200 1209600 7200"
+    ]
+  },
+  "marien-apotheke-grefrath-app.de": {
+    "MX": [
+      "10 mail.wortundbildverlag.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.securehost.de ?all\""
+    ],
+    "NS": [
+      "ns1.wortundbildverlag.net.",
+      "ns2.wortundbildverlag.net."
+    ],
+    "SOA": [
+      "ns1.wortundbildverlag.net. support.variomedia.de. 2024052517 28800 7200 1209600 86400"
+    ]
+  },
+  "centreconsiliereavort.ro": {
+    "MX": [
+      "30 mx3.spatiul.ro.",
+      "40 mx4.spatiul.ro.",
+      "10 mx1.spatiul.ro.",
+      "20 mx2.spatiul.ro."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:80.96.32.33 ip4:45.134.163.117 ip4:176.223.66.13 +a +mx ~all\""
+    ],
+    "NS": [
+      "ns3.spatiul.ro.",
+      "ns4.spatiul.ro."
+    ],
+    "SOA": [
+      "ns3.spatiul.ro. tech.spatiul.ro. 2026110205 3600 7200 1209600 86400"
+    ]
+  },
+  "infoaboutnetwork.com": {
+    "MX": [
+      "10 mail.infoaboutnetwork.com."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx ip4:198.251.81.14 ~all\""
+    ],
+    "NS": [
+      "rachel.ns.cloudflare.com.",
+      "rustam.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "rachel.ns.cloudflare.com. dns.cloudflare.com. 2422527678 10000 2400 604800 1800"
+    ]
+  },
+  "11853prospecthill.com": {},
+  "passwordstore.it": {
+    "MX": [
+      "0 passwordstore.it."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:136.144.171.83 ip4:185.108.112.66 +a +mx ~all\""
+    ],
+    "NS": [
+      "ns1.server15localweb.com.",
+      "ns2.server15localweb.com."
+    ],
+    "SOA": [
+      "ns1.server15localweb.com. webmaster.localweb.it. 2026111101 3600 1800 1209600 86400"
+    ]
+  },
+  "avocatalinamanciu.ro": {
+    "MX": [
+      "30 mx03.whmpanels.com.",
+      "20 mx02.whmpanels.com.",
+      "10 mx01.whmpanels.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:relay.romarg.net -all\""
+    ],
+    "NS": [
+      "ns4.romarg.com.",
+      "ns2.romarg.com.",
+      "ns1.romarg.com.",
+      "ns3.romarg.com."
+    ],
+    "SOA": [
+      "ns1.romarg.com. hostmaster.romarg.com. 2026112601 3600 1800 1209600 86400"
+    ]
+  },
+  "abcdpinturas.com.br": {
+    "MX": [
+      "5 mx-vip-02.uni5.net.",
+      "5 mx-vip-01.uni5.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.uni5.net -all\""
+    ],
+    "NS": [
+      "dns2.americansolutions.com.br.",
+      "dns4.americansolutions.com.br.",
+      "dns1.americansolutions.com.br.",
+      "dns3.americansolutions.com.br."
+    ],
+    "SOA": [
+      "dns1.americansolutions.com.br. abuse.uni5.net. 2608250991 86400 14400 604800 3600"
+    ]
+  },
+  "dssfla.com": {
+    "MX": [
+      "10 dssfla-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"MS=ms15089315\"",
+      "\"google-site-verification=UbZosmO0LV8x6hizQ-zYWybwvSgmW_WhIllDUCBoVaI\"",
+      "\"v=spf1 include:spf.protection.outlook.com -all\""
+    ],
+    "NS": [
+      "ns35.worldnic.com.",
+      "ns36.worldnic.com."
+    ],
+    "SOA": [
+      "NS35.WORLDNIC.com. namehost.WORLDNIC.com. 118022018 10800 3600 604800 3600"
+    ]
+  },
+  "weducars.co.za": {
+    "MX": [
+      "0 weducars.co.za."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:65.98.127.20 include:spf.mysecurecloudhost.com ip4:198.38.92.102 ip4:77.95.113.16 +a +mx +ip4:104.247.73.203 ~all\""
+    ],
+    "NS": [
+      "ns2.mysecurecloudhost.com.",
+      "ns4.mysecurecloudhost.com.",
+      "ns1.mysecurecloudhost.com.",
+      "ns3.mysecurecloudhost.com."
+    ],
+    "SOA": [
+      "ns1.mysecurecloudhost.com. hannes.cssbidesign.com. 2026110200 3600 1800 1209600 86400"
+    ]
+  },
+  "4stonebuildings.com": {
+    "MX": [
+      "20 eu-smtp-inbound-2.mimecast.com.",
+      "10 eu-smtp-inbound-1.mimecast.com."
+    ],
+    "TXT": [
+      "\"dmm3f68lcf17l3cdncd9bgtwpb76pcpp\"",
+      "\"apple-domain-verification=jj0xXCDvDG2JCmX6\"",
+      "\"zrm954h9zz0tfys9s7r339v2d776z847\"",
+      "\"MS=ms96883797\"",
+      "\"f612vsqgjwqqkfmx729p9t24x778gvln\"",
+      "\"pl1a99jvkuca7bt0p1l1la52tk\"",
+      "\"google-site-verification=u86DWV04l66JZmNIqN0jmqKkaSajBHDIb7csxzzyvnw\"",
+      "\"ca3-7b1931f28f3044089e1f952f2d203a4e\"",
+      "\"0ed1fe018ad4aef52f370442ff989901a7a851870b\"",
+      "\"v=spf1 include:spf.protection.outlook.com include:_spf.google.com include:spf.mtasv.net include:spfa.cpmails.com include:eu._netblocks.mimecast.com -all\""
+    ],
+    "NS": [
+      "itzel.ns.cloudflare.com.",
+      "troy.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "itzel.ns.cloudflare.com. dns.cloudflare.com. 2421420918 10000 2400 604800 1800"
+    ]
+  },
+  "maniaupiekszania.pl": {
+    "MX": [
+      "10 mail.maniaupiekszania.pl."
+    ],
+    "TXT": [
+      "\"google-site-verification=4p4_XGeQvT7ehbEegAsoy2_Onf7hh1tG5-Y09_fmO0U\"",
+      "\"v=spf1 a mx ip4:138.201.169.199 include:spf.getspace.us ip4:5.9.68.102 ip6:2a01:4f8:161:7346:0:0:0:2 ~all\""
+    ],
+    "NS": [
+      "ns4.getspace.us.",
+      "ns3.getspace.us."
+    ],
+    "SOA": [
+      "ns3.getspace.us. hostmaster.maniaupiekszania.pl. 2026103005 3600 3600 1209600 1800"
+    ]
+  },
+  "sprucemeadowsmd.com": {
+    "NS": [
+      "ns01.domaincontrol.com.",
+      "ns02.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns01.domaincontrol.com. dns.jomax.net. 2026071600 28800 7200 604800 600"
+    ]
+  },
+  "natedea.co.uk": {
+    "MX": [
+      "20 b.mx.verygoodemail.com.",
+      "10 a.mx.verygoodemail.com."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx include:spf.flexidial.com include:relay.mailchannels.net ~all\""
+    ],
+    "NS": [
+      "ns-1809.awsdns-34.co.uk.",
+      "ns-1385.awsdns-45.org.",
+      "ns-417.awsdns-52.com.",
+      "ns-592.awsdns-10.net."
+    ],
+    "SOA": [
+      "ns-592.awsdns-10.net. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  },
+  "loizillon.com": {
+    "MX": [
+      "10 mx3.mail.ovh.net.",
+      "1 mx4.mail.ovh.net."
+    ],
+    "TXT": [
+      "\"1|www.loizillon.com\""
+    ],
+    "NS": [
+      "ns18.ovh.net.",
+      "dns18.ovh.net."
+    ],
+    "SOA": [
+      "dns18.ovh.net. tech.ovh.net. 2022042500 86400 3600 3600000 300"
+    ]
+  },
+  "haus-muehlenfeld-pommerby.de": {
+    "MX": [
+      "10 mx01.ionos.de.",
+      "10 mx00.ionos.de."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf-eu.ionos.com ~all\""
+    ],
+    "NS": [
+      "ns1083.ui-dns.org.",
+      "ns1124.ui-dns.com.",
+      "ns1092.ui-dns.biz.",
+      "ns1086.ui-dns.de."
+    ],
+    "SOA": [
+      "ns1083.ui-dns.org. hostmaster.1und1.com. 2017060120 28800 7200 604800 600"
+    ]
+  },
+  "arenaskolor.se": {
+    "MX": [
+      "0 arenaskolor-se.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"MS=ms98053573\"",
+      "\"v=spf1 a mx include:spf.protection.outlook.com include:sendgrid.net ~all\""
+    ],
+    "NS": [
+      "ns2.koneovbg.se.",
+      "ns3.koneovbg.se.",
+      "ns4.koneovbg.se.",
+      "ns1.koneovbg.se."
+    ],
+    "SOA": [
+      "ns1.ilait.se. registry.ilait.se. 2025092709 14400 3600 1209600 86400"
+    ]
+  },
+  "boken.ch": {
+    "MX": [
+      "10 mx1.mail.hostpoint.ch.",
+      "10 mx2.mail.hostpoint.ch."
+    ],
+    "TXT": [
+      "\"v=spf1 redirect=spf-permissive.mail.hostpoint.ch\""
+    ],
+    "NS": [
+      "ns3.hostpoint.ch.",
+      "ns2.hostpoint.ch.",
+      "ns.hostpoint.ch."
+    ],
+    "SOA": [
+      "ns.hostpoint.ch. hostmaster.hostpoint.ch. 1796860800 14400 1800 604800 3600"
+    ]
+  },
+  "restwellstreetmedicalcentre.com.au": {
+    "MX": [
+      "0 mail.restwellstreetmedicalcentre.com.au."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx include:spf.hostingplatform.net.au ~all\""
+    ],
+    "NS": [
+      "ns2.syd5.hostingplatform.net.au.",
+      "ns1.syd5.hostingplatform.net.au."
+    ],
+    "SOA": [
+      "ns1.syd5.hostingplatform.net.au. root.s02de.syd5.hostingplatform.net.au. 2026110900 86400 7200 3600000 1800"
+    ]
+  },
+  "den-a-sha.co.jp": {
+    "MX": [
+      "0 den-a-sha.co.jp."
+    ],
+    "TXT": [
+      "\"v=spf1 +a:sv17095.xserver.jp +a:den-a-sha.co.jp +mx include:spf.sender.xserver.jp ~all\""
+    ],
+    "NS": [
+      "ns1.xserver.jp.",
+      "ns3.xserver.jp.",
+      "ns4.xserver.jp.",
+      "ns5.xserver.jp.",
+      "ns2.xserver.jp."
+    ],
+    "SOA": [
+      "ns1.xserver.jp. root.xserver.jp. 0 10800 3600 604800 3600"
+    ]
+  },
+  "365outsource.com": {
+    "MX": [
+      "2 alt1.aspmx.l.google.com.",
+      "1 aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=RyNNzyDb_OPBwXL3seIbfnI2spEECMhveP-Jzr9yYzk\"",
+      "\"v=spf1 include:_spf.google.com include:spf.mailjet.com ip4:72.10.34.100 -all\"",
+      "\"zoho-verification=zb64559358.zmverify.zoho.com\"",
+      "\"google-site-verification=OiWRWySGXhWlgUPxK-X-xlHC8XHAXlEcSQJRMMh4U0w\""
+    ],
+    "NS": [
+      "phil.ns.cloudflare.com.",
+      "jill.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "jill.ns.cloudflare.com. dns.cloudflare.com. 2421109880 10000 2400 604800 1800"
+    ]
+  },
+  "aida-cruises.at": {
+    "MX": [
+      "5 aidacruises-at01b.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"cisco-ci-domain-verification=598b9400e19307d03156f96c69d687eb4d228d1d24c60c9e3653c9f82cd75e93\"",
+      "\"v=spf1 mx include:spf.protection.outlook.com include:spf.tmes.trendmicro.com ip4:52.17.62.50 ip4:3.252.108.176/28 ip4:13.39.103.16/28 ip4:91.223.2.12 ip4:91.223.2.17 a:smtpuk.thruinc.net -all\"",
+      "\"google-site-verification=h63P2iu1fnGeEd_SmbgFa3LTnw53CA29TfeJLhtvWso\""
+    ],
+    "NS": [
+      "a22-65.akam.net.",
+      "a1-9.akam.net.",
+      "a11-67.akam.net.",
+      "a2-65.akam.net.",
+      "a13-65.akam.net."
+    ],
+    "SOA": [
+      "a1-9.akam.net. hostmaster.aida-cruises.at. 20 7200 900 1209600 86400"
+    ]
+  },
+  "lets.gr": {
+    "MX": [
+      "10 mail.lets.gr."
+    ],
+    "NS": [
+      "dns2.papaki.gr.",
+      "dns1.papaki.gr."
+    ],
+    "SOA": [
+      "dns1.papaki.gr. support.papaki.gr. 2025112504 10800 3600 1209600 3600"
+    ]
+  },
+  "skywayrestaurants.net": {
+    "MX": [
+      "0 skywayrestaurants.net."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx ptr include:hostmonster.com ?all\""
+    ],
+    "NS": [
+      "ns1.hostmonster.com.",
+      "ns2.hostmonster.com."
+    ],
+    "SOA": [
+      "ns1.hostmonster.com. root.host2009.hostmonster.com. 2026052100 86400 7200 3600000 300"
+    ]
+  },
+  "2020wealthadvisory.com": {
+    "MX": [
+      "10 alt3.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.google.com ~all\"",
+      "\"MS=333F5AC52CEF7D7CB9389003973963CBF08AC2C3\""
+    ],
+    "NS": [
+      "ns-cloud-b2.googledomains.com.",
+      "ns-cloud-b3.googledomains.com.",
+      "ns-cloud-b4.googledomains.com.",
+      "ns-cloud-b1.googledomains.com."
+    ],
+    "SOA": [
+      "ns-cloud-b1.googledomains.com. cloud-dns-hostmaster.google.com. 9 21600 3600 259200 300"
+    ]
+  },
+  "hnafirm.com": {
+    "MX": [
+      "50 mx3.zoho.com.",
+      "10 mx.zoho.com.",
+      "20 mx2.zoho.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:zohomail.com ~all\""
+    ],
+    "NS": [
+      "ns72.domaincontrol.com.",
+      "ns71.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns71.domaincontrol.com. dns.jomax.net. 2026010304 28800 7200 604800 600"
+    ]
+  },
+  "itsolutions24.pl": {
+    "MX": [
+      "5 mail17.lh.pl."
+    ],
+    "TXT": [
+      "\"6592d8d50ff2a9e234264179df547df301aaf06aec182d66dfe86bb5065f017\"",
+      "\"v=spf1 include:_spf.lh.pl -all\"",
+      "\"43d0746bb41abf4f4be9d83bf136952f658a394e0e14a9f32c73b988458b710\"",
+      "\"6c6c233f18c5fd1a87c96cac7b7462250afbc3ca2034692429f90a08b492605\""
+    ],
+    "NS": [
+      "ns2.lighthosting.net.",
+      "ns.lh.pl."
+    ],
+    "SOA": [
+      "ns.lh.pl. root.lh.pl. 2008052701 1200 600 604800 86400"
+    ]
+  },
+  "aaice.net": {
+    "MX": [
+      "0 aaice-net.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"anthropic-domain-verification-c3g50p=e3gXtUG70rNp1HxhLm4MK9hsx\"",
+      "\"v=spf1 include:spf.protection.outlook.com -all\"",
+      "\"ca3-e59e4e26005a4c8f8dfccff231e8eca3\""
+    ],
+    "NS": [
+      "ns74.domaincontrol.com.",
+      "ns73.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns73.domaincontrol.com. dns.jomax.net. 2026092401 28800 7200 604800 600"
+    ]
+  },
+  "ecolab.com": {
+    "MX": [
+      "10 ecolab-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"hSBEuBSnvvr4FdWQvho5E3KGhzDLiCfNzdbi+ck1a2/lpKVJa98oGha3KGxg5K/wdQIsnBLVQpQ2KYDK1g8vIw==\"",
+      "\"google-site-verification=5ZvlYJMY9CMjbxtd-alh1WJPjsTtaKS2sSOTagZBrJI\"",
+      "\"docusign=4e0224e3-bbab-4912-879c-318dd6d27b6d\"",
+      "\"d365mktkey=1lisduc6bv8zn98ummnsjtgtb\"",
+      "\"0ed1fe018a70de7c6897f94871964286e5f9751d8a\"",
+      "\"mixpanel-domain-verify=546067aa-d474-4621-9a55-795e0889e17f\"",
+      "\"MS=ms92853340\"",
+      "\"zoho-verification=zb84213106.zmverify.zoho.com\"",
+      "\"google-site-verification=05kx3FjAqbTsd-4l_r1VPCIWDsD_7MLn9cp63VYh_s8\"",
+      "\"teamviewer-sso-verification=d792601900db4f258ef8882c14575216\"",
+      "\"google-site-verification=mUml9ZPsFgFEHwavb5u85vO7wnjhiMEwkzpKD9gCBQM\"",
+      "\"MS=ms89653830\"",
+      "\"00DUD000006EEXV=1TBUD00000009L4\"",
+      "\"adobe-sign-verification=adc7865cc5a2567972e348c35878e0f8\"",
+      "\"adobe-sign-verification=f797930c4074f626249d9d782e7fe4a1\"",
+      "\"v=verifydomain MS=ms47633727\"",
+      "\"google-site-verification=LLFgIjcmBoi8Wxr_5y5T28m6lBfmzEpAr4edDQGNZHk\"",
+      "\"google-site-verification=JWbFHpYyz0Vj2u17XKr9sU98gz6B8TTmQkH_huGt-eI\"",
+      "\"MS=ms42433830\"",
+      "\"firebase=ecolab-eroi\"",
+      "\"ms-domain-verification=c267e038-4299-468d-a6fa-93b002600880\"",
+      "\"anthropic-domain-verification-065fcq=WN28gUMhPz36Slh2C8EnXfhbx\"",
+      "\"twilio-domain-verification=d50c42efe7f5c09c5e2d2a08371c0fc2\"",
+      "\"google-site-verification=_QAsNlBSgy_iK7Fb16tJVwJoPjp-cGkcLeMTjqnYqSY\"",
+      "\"autodesk-domain-verification=mOWVOZlBIJdIH40oNJnC\"",
+      "\"sitecore-domain-verification=7bb3ea1965f547169f19716d819884cd\"",
+      "\"nintex.6887bb516be4d51c23417245\"",
+      "\"v=verifydomain MS=ms97813268\"",
+      "\"jamf-site-verification=RdQ-X2zQYk-_MkG7ZQ_ayA\"",
+      "\"msfpkey=4ta0r74t97b2zlxglo5acjcor\"",
+      "\"google-site-verification=9E8wNcMM1qCUmaLhnuUpE_6HX1YcSKtxtG93IWVUHto\"",
+      "\"00D7Z000000AEMJ=1TBVc00000003E1\"",
+      "\"v=verifydomain MS=ms31941469\"",
+      "\"miro-verification=603cc318beac068a41201c140b34c4e02eda4b41\"",
+      "\"google-site-verification=TMDCHxwa6biVHocjxI_mccBlwfjGyZoz7V5zLGRI7HY\"",
+      "\"ms-domain-verification=9d8b8b0c-950c-40a8-b2e6-764b3d5fc518\"",
+      "\"ms-domain-verification=803c415b-c782-4dd3-be4a-d4bb1a2ab570\"",
+      "\"google-site-verification=k3GztAA8L1Lz1e7aVyBXpPOZycJmuq9Toub9l2ZwdBE\"",
+      "\"pinterest-site-verification=11f1ff8e79849cfbd38e8c190b362e57\"",
+      "\"google-site-verification=uuRw3YUIl8TS3gf64UxhABdjQ2PpdE_TtU9yhTT5Pnw\"",
+      "\"amazonses:H+Z9baR4rrODp8BJ80fo8veNMgTbrhHVGOiAISRm4AY=\"",
+      "\"facebook-domain-verification=noc48eonemku3erpqfmj5mcltiqnht\"",
+      "\"amazonses:WGy1TTzOYADSFNTF8/dJREhCtLMMB2R5bak5Cv2ds2I=\"",
+      "\"v=msv1 t=DB5A83EB-72B0-473A-AD70-CC7ED229D1B8\"",
+      "\"figma-domain-verification=55e733879553ea1598ba465567ecdc3416a8c7bd83163a90c0e9f40f26b4a4fb-1768813508\"",
+      "\"google-site-verification=PiCgFL6yHdmxBmLMJQ43HHMjr6NuXRyKdXMeHDs9S-w\"",
+      "\"v=spf1 include:%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email ~all\"",
+      "\"ta2ukr051os7ta9illabfq2jaj\"",
+      "\"google-site-verification=bsCghkZ935yHwNfbmuAMBcC2BF_L5fr6M6YiFezcJ7Q\"",
+      "\"apple-domain-verification=6ztuI6i7sWkFE4ZB\"",
+      "\"smartsheet-site-validation=CrZdGgex2dWlyyvP8forJZ7dL08pM701\"",
+      "\"globalsign-domain-verification=zWPU60YFQ0yGYYzxisvoXHgatL_-vEWm_fmAqeVOU6\"",
+      "\"globalsign-domain-verification=IKP42b_14E6c1gUHTYKgXqj3o5aasL2hd9ECM1tSJP\"",
+      "\"wiz-domain-verification=8c2c89ab07dd2c240c2b37bb21fa70ca28e978cb860c8a43f2e225224a0e4607\""
+    ],
+    "NS": [
+      "ha2.markmonitor.zone.",
+      "ha1.markmonitor.zone.",
+      "ha4.markmonitor.zone.",
+      "ha3.markmonitor.zone."
+    ],
+    "SOA": [
+      "ha1.markmonitor.zone. domain\\.registrar.ecolab.com. 2026120701 86400 10800 604800 10800"
+    ]
+  },
+  "mehmetefendimacedonia.com": {
+    "MX": [
+      "5 mail.mehmetefendimacedonia.com."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx a:mehmetefendimacedonia.com ip4:85.118.91.29 -all\""
+    ],
+    "NS": [
+      "boriana.boriananet.com.",
+      "ns.boriananet.com."
+    ],
+    "SOA": [
+      "ns.boriananet.com. support.boriananet.com. 2026112600 14400 3600 1209600 38400"
+    ]
+  },
+  "laplumedelisibilite.fr": {
+    "MX": [
+      "5 mx2.mail.ovh.net.",
+      "100 mx3.mail.ovh.net.",
+      "1 mx1.mail.ovh.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:mx.ovh.com -all\"",
+      "\"1|www.laplumedelisibilite.fr\""
+    ],
+    "NS": [
+      "ns102.ovh.net.",
+      "dns102.ovh.net."
+    ],
+    "SOA": [
+      "dns102.ovh.net. tech.ovh.net. 2096031205 86400 3600 3600000 60"
+    ]
+  },
+  "2ldm.com": {
+    "MX": [
+      "0 2ldm-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:secureserver.net -all\"",
+      "\"MS=ms66730853\"",
+      "\"google-site-verification=G59-ujXeo1Vp2gRtC-rahwCcUunpVleJEJh1Pvc8cZ8\""
+    ],
+    "NS": [
+      "ns21.domaincontrol.com.",
+      "ns22.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns21.domaincontrol.com. dns.jomax.net. 2026120802 28800 7200 604800 600"
+    ]
+  },
+  "westchesterpointechiro.com": {
+    "MX": [
+      "0 westchesterpointechiro-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.protection.outlook.com -all\""
+    ],
+    "NS": [
+      "ns01.domaincontrol.com.",
+      "ns02.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns01.domaincontrol.com. dns.jomax.net. 2019082300 28800 7200 604800 600"
+    ]
+  },
+  "cei-expertises.fr": {
+    "MX": [
+      "5 mx1.hostinger.com.",
+      "10 mx2.hostinger.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.mail.hostinger.com include:_spf.reach.hostinger.com ~all\""
+    ],
+    "NS": [
+      "ns1.dns-parking.com.",
+      "ns2.dns-parking.com."
+    ],
+    "SOA": [
+      "ns1.dns-parking.com. dns.hostinger.com. 2026121001 10000 2400 604800 600"
+    ]
+  },
+  "seringa-safaris.com": {
+    "MX": [
+      "0 seringa-safaris.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=Ip-2rwHymQ5aTtDNcKxnRSJd65ehRLGDKaPBQQw77Nc\"",
+      "\"v=spf1 ip4:184.173.239.119 a mx include:websitewelcome.com ~all\""
+    ],
+    "NS": [
+      "ns2091.hostgator.com.",
+      "ns2092.hostgator.com."
+    ],
+    "SOA": [
+      "ns6321.hostgator.com. dnsadmin.gator3161.hostgator.com. 2026121201 86400 7200 3600000 86400"
+    ]
+  },
+  "1planettechnologies.weebly.com": {},
+  "soziale-dreigliederung.de": {
+    "MX": [
+      "10 parking12.kv.de."
+    ],
+    "TXT": [
+      "\"8d3bfa91bd4e1ce5ecce7cae7518fd1b813e4112\"",
+      "\"saw-market=a359b45c-d7c0-4eb3-9d59-33054c837e64\"",
+      "\"nameshift=xx5wrt\"",
+      "\"d7fc976677194190b816d599c487872b\"",
+      "\"v=spf1 a:parking12.kv.de -all\"",
+      "\"10f1e24b13d18223c2ae5f694fe39483aa021ed6\"",
+      "\"c3df79d5324c4e6263f0a865b4eaae0b.elitedomains.de\"",
+      "\"4a120ae4-b424-4bbb-a4f5-7c972f1537ca\"",
+      "\"afternic-verification-RZ69zFdYqwbprh9z36NsMd\""
+    ],
+    "NS": [
+      "ns2.kv-gmbh.de.",
+      "ns1.kv-gmbh.de."
+    ],
+    "SOA": [
+      "ns1.kv-gmbh.de. hostmaster.kv.de. 2024030107 7200 2400 1209600 3600"
+    ]
+  },
+  "premierhomeremodeling.net": {
+    "NS": [
+      "ns44.domaincontrol.com.",
+      "ns43.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns43.domaincontrol.com. dns.jomax.net. 2022092500 28800 7200 604800 600"
+    ]
+  },
+  "bas-ingenieria.cl": {
+    "MX": [
+      "0 bas-ingenieria.cl."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:51.161.0.136 ip4:51.79.1.226 ip4:142.44.146.248 ip4:192.99.237.176 +a +mx +ip4:54.39.125.95 +ip4:190.107.176.120 +ip4:190.107.176.216 +ip4:138.117.149.208 +ip4:138.117.148.91 +ip4:190.107.176.119 ~all\""
+    ],
+    "NS": [
+      "cl.hnc.cl.",
+      "cl4.hnc.cl."
+    ],
+    "SOA": [
+      "cl.hnc.cl. reportes.hostingnet.cl. 2026121305 3600 1800 1209600 86400"
+    ]
+  },
+  "produkttheater.de": {
+    "NS": [
+      "ns1.webgo.de.",
+      "ns2.webgo.de.",
+      "ns3.webgo.de.",
+      "ns4.webgo.de."
+    ],
+    "SOA": [
+      "ns1.webgo.de. hostmaster.webgo.de. 2016062604 28800 7200 1309600 86400"
+    ]
+  },
+  "unnames.com": {
+    "MX": [
+      "10 mail23.onamae.ne.jp."
+    ],
+    "NS": [
+      "03.dnsv.jp.",
+      "04.dnsv.jp.",
+      "01.dnsv.jp.",
+      "02.dnsv.jp."
+    ],
+    "SOA": [
+      "01.dnsv.jp. hostmaster.dnsv.jp. 1796611505 3600 900 604800 300"
+    ]
+  },
+  "handycars.com": {
+    "MX": [
+      "0 handycars-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:75.144.129.105 ip4:71.255.140.222 ip4:71.255.138.160/29 ip4:136.179.128.0/23 include:spf.protection.outlook.com a:dispatch-us.ppe-hosted.com include:sendgrid.net ~all\""
+    ],
+    "NS": [
+      "ns29.domaincontrol.com.",
+      "ns30.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns29.domaincontrol.com. dns.jomax.net. 2026110405 28800 7200 604800 600"
+    ]
+  },
+  "antikebau.de": {
+    "MX": [
+      "10 www149.your-server.de."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx ~all\""
+    ],
+    "NS": [
+      "ns3.second-ns.de.",
+      "ns.second-ns.com.",
+      "ns1.your-server.de."
+    ],
+    "SOA": [
+      "ns1.your-server.de. postmaster.your-server.de. 2026010900 14400 1800 604800 7200"
+    ]
+  },
+  "3strandschurch.org": {
+    "MX": [
+      "0 mx1-usg2.ppe-hosted.com.",
+      "0 mx2-usg2.ppe-hosted.com.",
+      "0 mx3-usg2.ppe-hosted.com."
+    ],
+    "TXT": [
+      "\"NETORGFT21378750.onmicrosoft.com\"",
+      "\"v=spf1 include:_spf-usg2.ppe-hosted.com include:secureserver.net ~all\""
+    ],
+    "NS": [
+      "ns53.domaincontrol.com.",
+      "ns54.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns53.domaincontrol.com. dns.jomax.net. 2026121004 28800 7200 604800 600"
+    ]
+  },
+  "alabamabuildingcontractor.com": {
+    "NS": [
+      "simon.ns.cloudflare.com.",
+      "aida.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "aida.ns.cloudflare.com. dns.cloudflare.com. 2422013908 10000 2400 604800 1800"
+    ]
+  },
+  "resourceservicesolutions.com": {
+    "MX": [
+      "10 mx1-us1.ppe-hosted.com.",
+      "20 mx2-us1.ppe-hosted.com."
+    ],
+    "TXT": [
+      "\"MS=ms95413230\"",
+      "\"v=spf1 a:dispatch-us.ppe-hosted.com include:secureserver.net -all\""
+    ],
+    "NS": [
+      "ns25.domaincontrol.com.",
+      "ns26.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns25.domaincontrol.com. dns.jomax.net. 2024081602 28800 7200 604800 600"
+    ]
+  },
+  "skywardspeech.com.au": {
+    "MX": [
+      "10 alt3.aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "1 aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:116.90.51.131 +a +mx +include:_spf.mailspamprotection.com +include:_spf.google.com +include:spf.mailcluster.com.au -all\"",
+      "\"google-site-verification=aTO27fLaVkeIcSE6KNhFzexxNwi6q6vdIxF3OboW40Q\""
+    ],
+    "NS": [
+      "ns1.digitalpacific.com.au.",
+      "ns4.digitalpacific.com.",
+      "ns3.digitalpacific.com.",
+      "ns2.digitalpacific.com.au."
+    ],
+    "SOA": [
+      "NS1.DIGITALPACIFIC.com.au. hostmaster.DIGITALPACIFIC.com.au. 2026060400 86400 7200 3600000 86400"
+    ]
+  },
+  "sevecoitalia.com": {
+    "MX": [
+      "10 mx.sevecoitalia.com."
+    ],
+    "TXT": [
+      "\"v=spf1 mx include:_spf.armada.it include:spf.mailrouter.it include:_spf.aruba.it -all\""
+    ],
+    "NS": [
+      "dns.technorail.com.",
+      "dns3.arubadns.net.",
+      "dns2.technorail.com.",
+      "dns4.arubadns.cz."
+    ],
+    "SOA": [
+      "dns.technorail.com. hostmaster.sevecoitalia.com. 2026061104 86400 7200 2592000 3600"
+    ]
+  },
+  "nielsbirk.dk": {
+    "MX": [
+      "10 mail.nielsbirk.dk."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:87.116.13.124 +a +mx include:spf.stom.dk ~all\""
+    ],
+    "NS": [
+      "ns5.gigahost.dk.",
+      "ns4.gigahost.dk.",
+      "ns3.gigahost.dk.",
+      "ns2.gigahost.dk.",
+      "ns1.gigahost.dk."
+    ],
+    "SOA": [
+      "ns1.gigahost.dk. hostmaster.nielsbirk.dk. 2026121001 10800 3600 604800 3600"
+    ]
+  },
+  "branson-connection.com": {
+    "MX": [
+      "10 mx156.hostedmxserver.com."
+    ],
+    "TXT": [
+      "\"v=spf1 -all\""
+    ],
+    "NS": [
+      "ns1.parklogic.com.",
+      "ns2.parklogic.com."
+    ],
+    "SOA": [
+      "ns1.parklogic.com. hostmaster.parklogic.com. 1 86400 7200 1209600 300"
+    ]
+  },
+  "phucankhanggroup.com": {
+    "MX": [
+      "10 mx9076.maychuemail.net.",
+      "5 mail9076.maychuemail.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.maychuemail.com ~all\"",
+      "\"_82q040q0m9kz1dfgs2p0n7ud4vchgx6\""
+    ],
+    "NS": [
+      "ns1.pavietnam.vn.",
+      "ns2.pavietnam.vn.",
+      "nsbak.pavietnam.net."
+    ],
+    "SOA": [
+      "nsbak.pavietnam.net. hostmaster.phucankhanggroup.com. 2026081108 14400 3600 1209600 86400"
+    ]
+  },
+  "roccofortehotels.cn": {
+    "TXT": [
+      "\"_br5d2q1lmju8vquvhctg6kz3sd2z3un\""
+    ],
+    "NS": [
+      "dns17.hichina.com.",
+      "dns18.hichina.com."
+    ],
+    "SOA": [
+      "dns17.hichina.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600"
+    ]
+  },
+  "everhartsoutdoor.com": {
+    "MX": [
+      "20 fallbackmx.spamexperts.eu.",
+      "40 everhartsoutdoor-com.mail.protection.outlook.com.",
+      "10 mx.spamexperts.com."
+    ],
+    "TXT": [
+      "\"MS=ms83295174\"",
+      "\"v=spf1 mx ptr ip4:71.86.12.24 a:antispamcloud.com include:spf.antispamcloud.com include:spf.protection.outlook.com ~all\""
+    ],
+    "NS": [
+      "micah.ns.cloudflare.com.",
+      "roxy.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "micah.ns.cloudflare.com. dns.cloudflare.com. 2420419580 10000 2400 604800 1800"
+    ]
+  },
+  "europeaninns.com": {
+    "MX": [
+      "0 europeaninns.com."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx ip4:165.140.200.6 ~all\""
+    ],
+    "NS": [
+      "ns1.aardvarkandassociatesinc.com.",
+      "ns2.aardvarkandassociatesinc.com."
+    ],
+    "SOA": [
+      "ns1.aardvarkandassociatesinc.com. netops.spearwarenetworks.com. 2026030701 3600 3600 1209600 86400"
+    ]
+  },
+  "massageforworldpeace.com": {
+    "MX": [
+      "10 alt4.aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "1 aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=afyQ7jRtcZQ4HHgy3avi9rQWjeu06A2onJ2Sw4bCdpc\"",
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "ns-us.1and1-dns.de.",
+      "ns-us.1and1-dns.com.",
+      "ns-us.1and1-dns.us.",
+      "ns-us.1and1-dns.org."
+    ],
+    "SOA": [
+      "ns-us.1and1-dns.com. hostmaster.1and1.com. 2016070525 28800 7200 604800 300"
+    ]
+  },
+  "cultivateventures.co.nz": {
+    "MX": [
+      "1 cultivateventures-co-nz.mail.protection.outlook.com."
+    ],
+    "NS": [
+      "ns2.crazydomains.com.",
+      "ns1.crazydomains.com."
+    ],
+    "SOA": [
+      "ns1.crazydomains.com. admin.syrahost.com. 1776896521 3600 7200 3600000 3600"
+    ]
+  },
+  "amaronbattery.in": {
+    "MX": [
+      "0 mail.amaronbattery.in."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx +ip4:63.250.38.202 +ip4:63.250.38.207 include:spf.web-hosting.com +ip4:63.250.38.206 ~all\""
+    ],
+    "NS": [
+      "dns1.namecheaphosting.com.",
+      "dns2.namecheaphosting.com."
+    ],
+    "SOA": [
+      "dns1.namecheaphosting.com. cpanel.tech.namecheap.com. 1711846004 86400 7200 3600000 86400"
+    ]
+  },
+  "radxmobile.com": {
+    "MX": [
+      "50 alt4.aspmx.l.google.com.",
+      "20 alt1.aspmx.l.google.com.",
+      "10 aspmx.l.google.com.",
+      "40 alt3.aspmx.l.google.com.",
+      "30 alt2.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.google.com ~all\"",
+      "\"google-site-verification=qLNbrwILkX3ZQfcCgzd84ugRrdpFA3arvadgYl2uTmA\""
+    ],
+    "NS": [
+      "ns14.wixdns.net.",
+      "ns15.wixdns.net."
+    ],
+    "SOA": [
+      "ns14.wixdns.net. support.wix.com. 2020090119 10800 3600 1209600 3600"
+    ]
+  },
+  "2-com.net": {
+    "MX": [
+      "0 2com-net0c.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"_npnef6z68gbx2jimvpkvez27rnbbhat\"",
+      "\"MS=ms70842538\"",
+      "\"v=spf1 include:spf.protection.outlook.com include:mailgun.org include:one.zoho.com -all\"",
+      "\"zoho-verification=zb25867667.zmverify.zoho.com\""
+    ],
+    "NS": [
+      "ns1-06.azure-dns.com.",
+      "ns2-06.azure-dns.net.",
+      "ns3-06.azure-dns.org.",
+      "ns4-06.azure-dns.info."
+    ],
+    "SOA": [
+      "ns1-06.azure-dns.com. dev-notices.peak10.com. 2015101427 3600 1200 1209600 3600"
+    ]
+  },
+  "3bsexcavating.com": {
+    "TXT": [
+      "\"google-site-verification=nUB3c6jQ7Ie4cb1jVNATDmFhAUeWIcc8SwyUpYlhI0I\""
+    ],
+    "NS": [
+      "ns2.monikerdns.net.",
+      "ns3.monikerdns.net.",
+      "ns4.monikerdns.net.",
+      "ns1.monikerdns.net."
+    ],
+    "SOA": [
+      "ns1.monikerdns.net. dnsadmin.moniker.com. 2022081003 10800 3600 604800 28800"
+    ]
+  },
+  "weissbauchpapageien.de": {
+    "NS": [
+      "ns1.redirectdom.com.",
+      "ns2.redirectdom.com."
+    ],
+    "SOA": [
+      "ns1.redirectdom.com. dnsmaster.ns1.redirectdom.com. 2026092401 10800 3600 604800 3600"
+    ]
+  },
+  "959marine.com": {
+    "MX": [
+      "5 alt2.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com."
+    ],
+    "NS": [
+      "dns014.b.register.com.",
+      "dns095.a.register.com.",
+      "dns082.d.register.com.",
+      "dns248.c.register.com."
+    ],
+    "SOA": [
+      "dns095.a.register.com. root.register.com. 2016111905 28800 7200 604800 3600"
+    ]
+  },
+  "hansis-knusperhendl-foodtruck.eatbu.com": {
+    "TXT": [
+      "\"google-site-verification=Bqks5fXQQrrkCvrsPU3TU7e9CoZROGq71MozKUYBfPQ\""
+    ]
+  },
+  "broganlmt.com": {
+    "MX": [
+      "10 alt3.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:dc-aa8e722993._spfm.broganlmt.com ~all\"",
+      "\"google-site-verification=FuAheKxQMDP2UbMzfj_Ixn7G5_l87XIVVp5kyqIWPOo\""
+    ],
+    "NS": [
+      "ns15.wixdns.net.",
+      "ns14.wixdns.net."
+    ],
+    "SOA": [
+      "ns14.wixdns.net. support.wix.com. 2025012700 10800 3600 1209600 3600"
+    ]
+  },
+  "juanmunozhomesmart.com": {
+    "NS": [
+      "ns-863.awsdns-43.net.",
+      "ns-413.awsdns-51.com.",
+      "ns-1979.awsdns-55.co.uk.",
+      "ns-1256.awsdns-29.org."
+    ],
+    "SOA": [
+      "ns-413.awsdns-51.com. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  },
+  "buchhaltungsservice-koenig.de": {
+    "MX": [
+      "10 buchhaltungsservicekoenig-de04i.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"sophos-domain-verification=2f8c5b861a72bde837a6a141339869387b6ee0e5448708ad9edbfe73d257b796\"",
+      "\"v=spf1 include:spf.protection.outlook.com -all\""
+    ],
+    "NS": [
+      "docks16.rzone.de.",
+      "shades04.rzone.de."
+    ],
+    "SOA": [
+      "shades04.rzone.de. hostmaster.strato-rz.de. 2021012603 86400 7200 604800 300"
+    ]
+  },
+  "solvos.nl": {
+    "MX": [
+      "0 solvos-nl.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"MS=ms80718062\"",
+      "\"v=spf1 include:spf.protection.outlook.com -all\""
+    ],
+    "NS": [
+      "cody.ns.cloudflare.com.",
+      "dana.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "cody.ns.cloudflare.com. dns.cloudflare.com. 2421807498 10000 2400 604800 1800"
+    ]
+  },
+  "261welfarefund.com": {
+    "MX": [
+      "10 261welfarefund-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.protection.outlook.com -all\"",
+      "\"MS=ms65525504\""
+    ],
+    "NS": [
+      "etienne.ns.cloudflare.com.",
+      "maeve.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "etienne.ns.cloudflare.com. dns.cloudflare.com. 2420217413 10000 2400 604800 1800"
+    ]
+  },
+  "costa-coffee.be": {
+    "MX": [
+      "10 custmx.cscdns.net."
+    ],
+    "TXT": [
+      "\"google-site-verification=q63nDiAa-u2xqoYchQ7r38kTZjtjNS5ARXPOoyK1qXc\"",
+      "\"v=spf1 -all\""
+    ],
+    "NS": [
+      "a14-66.akam.net.",
+      "a1-61.akam.net.",
+      "a26-64.akam.net.",
+      "a3-65.akam.net.",
+      "a9-66.akam.net.",
+      "a24-65.akam.net."
+    ],
+    "SOA": [
+      "ns1.costa-coffee.be. hostmaster.costa-coffee.be. 2021052809 28800 7200 604800 14400"
+    ]
+  },
+  "startravelcompany.com": {
+    "MX": [
+      "5 alt1.aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"NETORGFT10129388.onmicrosoft.com\"",
+      "\"google-site-verification=ced1dehQsE2nZ78wgJ8PjPb5hxvkhChnbqteL9ImQ8E\"",
+      "\"google-site-verification=WKJ13cAihajr6ornTEP99YxXl7eXZVMZlCVhhnJeBlM\"",
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "ns05.domaincontrol.com.",
+      "ns06.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns05.domaincontrol.com. dns.jomax.net. 2025031100 28800 7200 604800 600"
+    ]
+  },
+  "disinfestazioniepiscine.it": {
+    "MX": [
+      "0 disinfestazioniepiscine.it."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:185.19.184.165 include:thirdeye.it ip4:185.19.184.178 +a +mx +ip4:185.19.184.0/22 ~all\""
+    ],
+    "NS": [
+      "ns15.thirdeye.it.",
+      "ns.thirdeye.systems."
+    ],
+    "SOA": [
+      "ns15.thirdeye.it. hosting.thirdeye.it. 2026121105 3600 1800 1209600 86400"
+    ]
+  },
+  "lscms.org": {
+    "MX": [
+      "5 alt2.aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "10 aspmx2.googlemail.com.",
+      "1 aspmx.l.google.com.",
+      "10 aspmx3.googlemail.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "dns1.registrar-servers.com.",
+      "dns2.registrar-servers.com."
+    ],
+    "SOA": [
+      "dns1.registrar-servers.com. hostmaster.registrar-servers.com. 1791818288 43200 3600 604800 3601"
+    ]
+  },
+  "3dwealthadvisory.com": {
+    "MX": [
+      "5 3dwealthadvisory.com.2.0001.arsmtp.com.",
+      "0 3dwealthadvisory.com.1.0001.arsmtp.com."
+    ],
+    "TXT": [
+      "\"knowbe4-site-verification=6caf3a504f3a9a71612256b6d38496b1\"",
+      "\"MS=ms25504298\"",
+      "\"ppe-d37ce410f947cb33db1c\"",
+      "\"in1utbf3fhbvub764nomof11n4\"",
+      "\"v=spf1 include:spf.protection.outlook.com -all\""
+    ],
+    "NS": [
+      "dns101.register.com.",
+      "dns102.register.com."
+    ],
+    "SOA": [
+      "DNS101.REGISTER.com. root.REGISTER.com. 124053113 10800 3600 604800 3600"
+    ]
+  },
+  "jackwills.com": {
+    "MX": [
+      "0 jackwills-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"bIKMsCf5RRpMMSwdmI1HiSf1SaDJFBYQia/tBSK7HDMrDnTl3nudRgUuIWa66xAYOM7kgHcrdtyFGsMYqBHMng==\"",
+      "\"v=spf1 include:spf.protection.outlook.com include:sendgrid.net include:email.easywebats.com ip4:212.135.6.0/24 ip4:50.31.33.75 ip4:77.86.28.73 ip4:86.17.5.233 ip4:86.17.5.229 ip4:195.11.175.229 ip4:109.176.84.229 -all\"",
+      "\"VtAhhhvd71NSt8MG8maeiR2r+bJRLHRf+NLjf3BWU53MOhBA4vw/wyBh+5d0OGDVaopSD5/Nr8FubTzn8vECKA==\"",
+      "\"q29gjymbhszjbrwwm42cbsyrkqwy7bph\"",
+      "\"globalsign-domain-verification=CxZ83pgXEpm-x1szuq1belrodNZzck2Lmc0TMBmkJy\"",
+      "\"google-site-verification=zYEWmYu3mNswxTBXHUXS5SKUZMoy3NtWJGdyBqkk4o4\"",
+      "\"q85-uha-9qq\"",
+      "\"MS=ms84529207\"",
+      "\"r75k3yfkslvkdmj379c351d75q360p1q\"",
+      "\"google-site-verification=CoQ3YPEX7P7y_3gVSyzZUsCPQxVHY1xAWwLdZ4KzvMk\"",
+      "\"hes=0ff65e81a69048bb9705b1cc1032ccb7\"",
+      "\"e3sdRWCOhAaY+satPpC6TNI22yqJ8FXmjNAcVXyXoqM=\"",
+      "\"facebook-domain-verification=z2vwaqj7g923czfmcgkjlm69pwg9df\""
+    ],
+    "NS": [
+      "ns1.netnames.net.",
+      "ns2.netnames.net.",
+      "ns5.netnames.net.",
+      "ns6.netnames.net."
+    ],
+    "SOA": [
+      "ns1.netnames.net. hostmaster.cscdns.net. 2018073190 10800 1800 3600000 86400"
+    ]
+  },
+  "nevsproductions.com": {
+    "MX": [
+      "5 smtp.rzone.de."
+    ],
+    "NS": [
+      "shades17.rzone.de.",
+      "docks04.rzone.de."
+    ],
+    "SOA": [
+      "shades17.rzone.de. hostmaster.strato-rz.de. 2021052218 86400 7200 604800 300"
+    ]
+  },
+  "kande-hoikuen.ed.jp": {
+    "MX": [
+      "10 kande-hoikuen.ed.jp."
+    ],
+    "TXT": [
+      "\"v=spf1 a:www2029.sakura.ne.jp mx ~all\""
+    ],
+    "NS": [
+      "ns2.dns.ne.jp.",
+      "ns1.dns.ne.jp."
+    ],
+    "SOA": [
+      "master.dns.ne.jp. tech.sakura.ad.jp. 2024080901 3600 900 3600000 3600"
+    ]
+  },
+  "orifoodsco.com": {
+    "MX": [
+      "10 aspmx.l.google.com.",
+      "40 alt3.aspmx.l.google.com.",
+      "20 alt1.aspmx.l.google.com.",
+      "30 alt2.aspmx.l.google.com.",
+      "50 alt4.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=e52M6V6UoMVuOkvRppUZWYRoUj6sWOWWyetrefWTd3U\"",
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "ns-cloud-a2.googledomains.com.",
+      "ns-cloud-a3.googledomains.com.",
+      "ns-cloud-a4.googledomains.com.",
+      "ns-cloud-a1.googledomains.com."
+    ],
+    "SOA": [
+      "ns-cloud-a1.googledomains.com. cloud-dns-hostmaster.google.com. 1 21600 3600 259200 300"
+    ]
+  },
+  "deerfieldbeachautomall.com": {
+    "TXT": [
+      "\"v=spf1 -all\""
+    ],
+    "NS": [
+      "ns2.dealer.com.",
+      "ns1.dealer.com."
+    ],
+    "SOA": [
+      "ns1.dealer.com. hostmaster.dealer.com. 2013010313 7200 7200 1209600 7200"
+    ]
+  },
+  "insieme.stanford.edu": {
+    "CNAME": [
+      "stanfordedu.edgesuite.net."
+    ]
+  },
+  "layer7innovations.ca": {
+    "MX": [
+      "5 alt1.aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "10 alt4.aspmx.l.google.com.",
+      "15 fwfr4if5s3s3duadz2yiduyq2cvjlexjphxbylj7ukgddzkow2rq.mx-verification.google.com.",
+      "5 alt2.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "yadiel.ns.cloudflare.com.",
+      "stephane.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "stephane.ns.cloudflare.com. dns.cloudflare.com. 2418627006 10000 2400 604800 1800"
+    ]
+  },
+  "makpharma-eg.com": {
+    "MX": [
+      "10 mailstore1.secureserver.net.",
+      "0 smtp.secureserver.net."
+    ],
+    "NS": [
+      "ns43.domaincontrol.com.",
+      "ns44.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns43.domaincontrol.com. dns.jomax.net. 2023101701 28800 7200 604800 600"
+    ]
+  },
+  "ejc-courtage-assurances.fr": {
+    "MX": [
+      "10 mx3.mail.ovh.net.",
+      "1 mx4.mail.ovh.net."
+    ],
+    "TXT": [
+      "\"1|www.ejc-courtage-assurances.fr\""
+    ],
+    "NS": [
+      "ns108.ovh.net.",
+      "dns108.ovh.net."
+    ],
+    "SOA": [
+      "dns108.ovh.net. tech.ovh.net. 2095744935 86400 3600 3600000 60"
+    ]
+  },
+  "ferrateoxidant.com": {
+    "MX": [
+      "10 mail.ferrateoxidant.com."
+    ],
+    "NS": [
+      "ns40.domaincontrol.com.",
+      "ns39.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns39.domaincontrol.com. dns.jomax.net. 2026121101 28800 7200 604800 600"
+    ]
+  },
+  "oakwell.vet": {
+    "MX": [
+      "1 oakwell-vet.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"MS=ms82186562\"",
+      "\"v=spf1 include:spf1.emailsecurity.app include:spf.protection.outlook.com -all\"",
+      "\"google-site-verification=xMKMUf6zpVI_vov12Lc9C5Undib--rWhNbpqKmPmLwc\""
+    ],
+    "NS": [
+      "dns1.registrar-servers.com.",
+      "dns2.registrar-servers.com."
+    ],
+    "SOA": [
+      "dns1.registrar-servers.com. hostmaster.registrar-servers.com. 1797036617 43200 3600 604800 3601"
+    ]
+  },
+  "mysterion.hr": {
+    "MX": [
+      "0 _dc-mx.02d2e21e9b72.mysterion.hr."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx +ip4:46.4.69.196 ~all\""
+    ],
+    "NS": [
+      "logan.ns.cloudflare.com.",
+      "kami.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "kami.ns.cloudflare.com. dns.cloudflare.com. 2419030596 10000 2400 604800 1800"
+    ]
+  },
+  "howellmotors.com": {
+    "MX": [
+      "0 howellmotors-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"MS=ms84975592\"",
+      "\"v=spf1 include:spf.protection.outlook.com -all\""
+    ],
+    "NS": [
+      "ns01.gcd-dns.com.",
+      "ns02.gcd-dns.com."
+    ],
+    "SOA": [
+      "ns01.gcd-dns.com. dns.jomax.net. 2024050900 28800 7200 604800 600"
+    ]
+  },
+  "lorenz-baumarkt.de": {
+    "MX": [
+      "0 lorenzbaumarkt-de01e.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.protection.outlook.com -all\"",
+      "\"MS=ms77984582\""
+    ],
+    "NS": [
+      "ns5.kasserver.com.",
+      "ns6.kasserver.com."
+    ],
+    "SOA": [
+      "ns5.kasserver.com. hostmaster.kasserver.com. 2612110128 28800 7200 1209600 7200"
+    ]
+  },
+  "eclairage-solaire-occitanie.com": {
+    "NS": [
+      "ns1.wixdns.net.",
+      "ns0.wixdns.net."
+    ],
+    "SOA": [
+      "ns0.wixdns.net. support.wix.com. 2024071010 10800 3600 1209600 3600"
+    ]
+  },
+  "cmc01village.com": {},
+  "maiquotes.net": {
+    "NS": [
+      "blue.foundationdns.org.",
+      "blue.foundationdns.com.",
+      "blue.foundationdns.net."
+    ],
+    "SOA": [
+      "blue.foundationdns.com. dns.cloudflare.com. 2418732286 10000 2400 604800 1800"
+    ]
+  },
+  "cmresolutions.com": {
+    "MX": [
+      "10 mail.cmresolutions.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:mfg.siteprotect.com ~all\""
+    ],
+    "NS": [
+      "b.dns.hostway.net.",
+      "a.dns.hostway.net."
+    ],
+    "SOA": [
+      "a.dns.hostway.net. hostmaster.siteprotect.com. 2023111716 28800 7200 604800 300"
+    ]
+  },
+  "wglchurch.com": {},
+  "nwmotorinn.com": {},
+  "dorpsbelangen.nu": {
+    "MX": [
+      "10 mx2.pub.mailpod10-cph3.one.com.",
+      "10 mx4.pub.mailpod10-cph3.one.com.",
+      "10 mx1.pub.mailpod10-cph3.one.com.",
+      "10 mx3.pub.mailpod10-cph3.one.com."
+    ],
+    "NS": [
+      "ns01.one.com.",
+      "ns02.one.com."
+    ],
+    "SOA": [
+      "ns01.one.com. hostmaster.one.com. 2026120201 14400 3600 1209600 600"
+    ]
+  },
+  "littlerockafamily.de": {},
+  "evelynanders.com": {
+    "MX": [
+      "1 aspmx.l.google.com."
+    ],
+    "NS": [
+      "ns1.w4rserver.com.",
+      "ns2.w4rserver.com."
+    ],
+    "SOA": [
+      "ns1.w4rserver.com. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  },
+  "domekvefaru.com": {
+    "MX": [
+      "10 imap.mail.webnode.com."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx include:spfuser.webnode.com -all\""
+    ],
+    "NS": [
+      "ns2.register.it.",
+      "ns1.register.it."
+    ],
+    "SOA": [
+      "ns1.register.it. hostmaster.register.it. 2026012501 10800 3600 604800 86400"
+    ]
+  },
+  "sdmdjentertainment.com": {
+    "NS": [
+      "ns38.domaincontrol.com.",
+      "ns37.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns37.domaincontrol.com. dns.jomax.net. 2025101801 28800 7200 604800 600"
+    ]
+  },
+  "ideenhunger.com": {
+    "MX": [
+      "20 mx2.ip-projects.de.",
+      "10 mx1.ip-projects.de."
+    ],
+    "TXT": [
+      "\"anthropic-domain-verification-fhvv7d=o72IYW9oJXXnJ5AFM3VE4MPqo\"",
+      "\"brevo-code:db9c83bde1c2ce1ca3d081ced98dbc31\"",
+      "\"MS=ms17587829\"",
+      "\"v=spf1 a mx ip4:185.194.237.190 ~all\"",
+      "\"facebook-domain-verification=gh13f4cc5ve42r1c3oyqupwxia0xow\""
+    ],
+    "NS": [
+      "ns3.ip-projects.de.",
+      "ns4.ip-projects.de."
+    ],
+    "SOA": [
+      "ns3.ip-projects.de. simon.ideenhunger.com. 2025101719 43200 14400 604800 86400"
+    ]
+  },
+  "jenniferbacksteininteriors.com": {
+    "MX": [
+      "0 jenniferbacksteininteriors-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:secureserver.net -all\"",
+      "\"NETORGFT4416298.onmicrosoft.com\""
+    ],
+    "NS": [
+      "ns02.squarespacedns.com.",
+      "ns04.squarespacedns.com.",
+      "dns4.p01.nsone.net.",
+      "dns1.p01.nsone.net.",
+      "dns3.p01.nsone.net.",
+      "ns03.squarespacedns.com.",
+      "dns2.p01.nsone.net.",
+      "ns01.squarespacedns.com."
+    ],
+    "SOA": [
+      "dns1.p01.nsone.net. hostmaster.nsone.net. 1736187836 43200 7200 1209600 3600"
+    ]
+  },
+  "elcolegiocongresosyrestaurante.com": {
+    "MX": [
+      "0 elcolegiocongresosyrestaurante.com."
+    ],
+    "TXT": [
+      "\"v=spf1 +a:sv7366.xserver.jp +a:elcolegiocongresosyrestaurante.com +mx include:spf.sender.xserver.jp ~all\""
+    ],
+    "NS": [
+      "ns3.xserver.jp.",
+      "ns4.xserver.jp.",
+      "ns2.xserver.jp.",
+      "ns1.xserver.jp.",
+      "ns5.xserver.jp."
+    ],
+    "SOA": [
+      "ns1.xserver.jp. root.xserver.jp. 0 10800 3600 604800 3600"
+    ]
+  },
+  "northshoremacnut.com": {
+    "MX": [
+      "10 smtp.google.com."
+    ],
+    "TXT": [
+      "\"apple-domain-verification=WttGpCcDHfB0lB9NF-NDygixivEgKUURiMilTTSBgBc\"",
+      "\"v=spf1 include:_spf.hostedemail.com ~all\"",
+      "\"google-site-verification=phm_8lPmTi-c2THPXOmXsHjm2x9IUmgLASKNhNYAtr0\""
+    ],
+    "NS": [
+      "ns6.wixdns.net.",
+      "ns7.wixdns.net."
+    ],
+    "SOA": [
+      "ns6.wixdns.net. support.wix.com. 2025110905 10800 3600 1209600 3600"
+    ]
+  },
+  "powercleaning.services": {
+    "MX": [
+      "30 mx30.mailspamprotection.com.",
+      "20 mx20.mailspamprotection.com.",
+      "10 mx10.mailspamprotection.com."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx +ip4:35.214.80.4  include:powercleaning.services.spf.auto.dnssmarthost.net ~all\""
+    ],
+    "NS": [
+      "ns2.siteground.net.",
+      "ns1.siteground.net."
+    ],
+    "SOA": [
+      "ns1.siteground.net. admins.siteground.com. 151 86400 7200 3600000 86400"
+    ]
+  },
+  "stoperbis.pl": {
+    "MX": [
+      "5 mail.iweb.pl."
+    ],
+    "TXT": [
+      "\"v=spf1 mx -all\"",
+      "\"MS=E152ECFBDE1E94C75BCD21B748F178B607D41736\""
+    ],
+    "NS": [
+      "merkury.perfect.net.pl.",
+      "dns.iweb.pl."
+    ],
+    "SOA": [
+      "dns.iweb.pl. pit.iweb.pl. 2022041902 43200 7200 1209600 7200"
+    ]
+  },
+  "verticalcommunitychurch.com": {},
+  "gitesducharmois.fr": {
+    "NS": [
+      "ns8.wixdns.net.",
+      "ns9.wixdns.net."
+    ],
+    "SOA": [
+      "ns8.wixdns.net. support.wix.com. 2023040907 10800 3600 1209600 3600"
+    ]
+  },
+  "allegrocreditbeta.com": {
+    "TXT": [
+      "\"_eoz3l2lr6ldydjcbqvkbv27lzdieaj4\"",
+      "\"v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com include:spf.mandrillapp.com ~all\"",
+      "\"_6l041glzubbgkdislhjfbb41435yl0y\"",
+      "\"QuoVadis=a5174858-32d8-4fef-bdd9-5965d5390131\"",
+      "\"_l5w9rntnzw1fua1s99l2l0edencrk7i\"",
+      "\"mandrill_verify.aJ8d_oGZNB0IwSxy9_iFoA\""
+    ],
+    "NS": [
+      "a20-64.akam.net.",
+      "a22-67.akam.net.",
+      "a3-64.akam.net.",
+      "a1-181.akam.net.",
+      "a18-66.akam.net.",
+      "a7-64.akam.net."
+    ],
+    "SOA": [
+      "a1-181.akam.net. hostmaster.allegrocreditbeta.com. 2023050927 3600 600 604800 300"
+    ]
+  },
+  "hoffmaninstitute.co.uk": {
+    "MX": [
+      "0 aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "10 aspmx2.googlemail.com.",
+      "10 aspmx3.googlemail.com."
+    ],
+    "TXT": [
+      "\"v=spf1 ip4:77.68.95.76 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "giancarlo.ns.cloudflare.com.",
+      "lauryn.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "giancarlo.ns.cloudflare.com. dns.cloudflare.com. 2419694889 10000 2400 604800 1800"
+    ]
+  },
+  "a3sec.com": {
+    "MX": [
+      "1 aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "10 aspmx3.googlemail.com.",
+      "10 aspmx2.googlemail.com.",
+      "5 alt2.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"slack-domain-verification=fqGFP2DfK9e1CrqC1rJzXObE4eTsFVxP0oMyT1Jy\"",
+      "\"anthropic-domain-verification-na5brq=LwmTeAR1RfmO3tu8vJsJnuM6y\"",
+      "\"google-site-verification=Rla3l-ZJ3W8UU6A0WCPMGbyYWRZia31mkaQUAg-m-j4\"",
+      "\"MS=FA5C4F54A5C1B9E6498CA8A2D611366013C8AD75\"",
+      "\"asv=c5047585027c3e4c6092884e8a2bbe61\"",
+      "\"google-site-verification=Iie14sELlO2WcFUxqN306RKOmsGHDTNBd0E8SG9TJIA\"",
+      "\"google-site-verification=ezRv773LP6FLj0KxRCrQGAg0PiOvVYedgexElOdmlwI\"",
+      "\"v=spf1 ip4:142.250.0.0/15 ip4:108.177.16.0/24 ip4:108.177.17.0/24 include:_spf.google.com include:_spf.salesforce.com include:4620545.spf06.hubspotemail.net include:_spf.stampymail.com ~all\"",
+      "\"atlassian-domain-verification=QFgRDDxRHbi6jc2Y4gnCchEYBTCEu/6JMPTFHlPOgUwRjP4azXutYRMQeFBakSiu\"",
+      "\"google-site-verification=K07tbkt8gg2J9lqHxgtQacfR1cJb8foMQf9t_sOF1Ac\"",
+      "\"atlassian-sending-domain-verification=12ca7fff-36b0-4cbc-9db0-f9fb646a8cd8\""
+    ],
+    "NS": [
+      "johnny.ns.cloudflare.com.",
+      "roxy.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "johnny.ns.cloudflare.com. dns.cloudflare.com. 2421800984 10000 2400 604800 1800"
+    ]
+  },
+  "concrete-fitness.edan.io": {},
+  "nicholsonchiro.com": {
+    "MX": [
+      "1 SMTP.GOOGLE.COM."
+    ],
+    "TXT": [
+      "\"google-site-verification=bUFQcUS6kp1DeiYcNlEg6vP9lEiBbbsKjwztaEXkNSI\"",
+      "\"v=spf1 include:_spf.google.com -all\""
+    ],
+    "NS": [
+      "ns6.dmmhosts.com.",
+      "ns66.dmmhosts.com."
+    ],
+    "SOA": [
+      "ns6.dmmhosts.com. aws.doctormultimedia.com. 2026101701 3600 1800 1209600 86400"
+    ]
+  },
+  "la-residenza-del-principe-rome-it.booked.net": {},
+  "jonesbuickgmc.com": {
+    "TXT": [
+      "\"google-site-verification=QrXt5efRdj4l_z7baPJ9dT3pXw7hZ603RaCDC4xl9E4\"",
+      "\"google-site-verification=lNSdvy9cte8EJS5hBGyTOqJhAqtfvhQxfCPy6aMsj4Y\""
+    ],
+    "NS": [
+      "piper.ns.cloudflare.com.",
+      "bob.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "bob.ns.cloudflare.com. dns.cloudflare.com. 2419921108 10000 2400 604800 1800"
+    ]
+  },
+  "xn--jobvrkstedet-9cb.nu": {
+    "MX": [
+      "10 mx.simply.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.simply.com ?all\""
+    ],
+    "NS": [
+      "ns4.simply.com.",
+      "ns1.simply.com.",
+      "ns2.simply.com.",
+      "ns3.simply.com."
+    ],
+    "SOA": [
+      "ns1.simply.com. hostmaster.simply.com. 2026093000 14400 3600 1209600 3600"
+    ]
+  },
+  "appelpsychotherapy.com": {
+    "MX": [
+      "10 aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=5VjR-Ghyy6ug3ylBNRsH3HFjvdre04Wq3SSY1_hw8XM\"",
+      "\"v=spf1 include:_spf.google.com ~all\""
+    ],
+    "NS": [
+      "ns2.wixdns.net.",
+      "ns3.wixdns.net."
+    ],
+    "SOA": [
+      "ns2.wixdns.net. support.wix.com. 2024031800 10800 3600 1209600 3600"
+    ]
+  },
+  "brucebournesold.com": {
+    "NS": [
+      "ns-1766.awsdns-28.co.uk.",
+      "ns-959.awsdns-55.net.",
+      "ns-137.awsdns-17.com.",
+      "ns-1225.awsdns-25.org."
+    ],
+    "SOA": [
+      "ns-137.awsdns-17.com. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  },
+  "pcb-cpb.com": {
+    "NS": [
+      "ns7.wixdns.net.",
+      "ns6.wixdns.net."
+    ],
+    "SOA": [
+      "ns6.wixdns.net. support.wix.com. 2020040815 10800 3600 1209600 3600"
+    ]
+  },
+  "chiantifiorentino.it": {
+    "MX": [
+      "10 mx.chiantifiorentino.it."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.aruba.it ~all\""
+    ],
+    "NS": [
+      "dns4.arubadns.cz.",
+      "dns.technorail.com.",
+      "dns2.technorail.com.",
+      "dns3.arubadns.net."
+    ],
+    "SOA": [
+      "dns.technorail.com. hostmaster.chiantifiorentino.it. 2026041001 86400 7200 2592000 3600"
+    ]
+  },
+  "11thhourracing.org": {
+    "MX": [
+      "40 alt3.aspmx.l.google.com.",
+      "50 alt4.aspmx.l.google.com.",
+      "30 alt2.aspmx.l.google.com.",
+      "20 alt1.aspmx.l.google.com.",
+      "10 aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"ca3-489ffe53c59244ab9ab48fac0cd5ac7c\"",
+      "\"google-site-verification=rG-QQaKP3UGHBR2MWMKgVzLIKkOBWdLMZ-b29gEARFw\"",
+      "\"google-site-verification=NMKvPy-CMngtK5aNdHw6HT5mMluXY05bzGUc7VI3kb0\"",
+      "\"proxy-ssl.webflow.com\"",
+      "\"google-site-verification=osPzbS9SMfuzkB672q1Jfj0hy4eRQ7iO1jfP3dHD4-s\"",
+      "\"MS=ms67642433\"",
+      "\"docusign=fd12395e-253f-4754-8862-be5aee117d53\"",
+      "\"adobe-idp-site-verification=07733fb5774f3104601d7ab27fb4c24d7a77f2d4e31abc5ce39c39dd0fb18ebf\"",
+      "\"knowbe4-site-verification=beeb90e158f06e8c875c7193bc630620\"",
+      "\"v=spf1 include:_spf.google.com include:_spf.salesforce.com ~all\"",
+      "\"slack-domain-verification=0VJLcsYtbOJ0U3VLZuW5NiQQArrj8NFkLRV1cfKN\"",
+      "\"ZOOM_verify_kQkltR81RySt0sBVCTkZFA\"",
+      "\"anthropic-domain-verification-7c058q=9EFc52c5k7ZVCulMZQRikElNr\"",
+      "\"google-site-verification=_N4GwJQXHUorYTL_N9CTlUl7I5xRoydg0Qax2bI4eug\"",
+      "\"atlassian-domain-verification=hHS8EThbf7shmFJvQya3q/vvPoWamOp8pi3GmIfikeJvU/lWV6maJjENt6XkgEpU\"",
+      "\"ca3-7f6bac2b684c4475a837fa5b8e6b8d0b\"",
+      "\"google-site-verification=tznWphdeYKVGDOJhnXnesX3GkMkvIVPe4Zd9KmvYW7c\""
+    ],
+    "NS": [
+      "ns49.domaincontrol.com.",
+      "ns50.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns49.domaincontrol.com. dns.jomax.net. 2026111903 28800 7200 604800 3600"
+    ]
+  },
+  "miratrade.com.tr": {
+    "MX": [
+      "1 smtp.google.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=n1jEUit3jHq8ckEMaoFkGxdFpUuVhxK8GeSTboZK_yA\""
+    ],
+    "NS": [
+      "norm.ns.cloudflare.com.",
+      "kim.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "kim.ns.cloudflare.com. dns.cloudflare.com. 2419472204 10000 2400 604800 1800"
+    ]
+  },
+  "freo.com.au": {
+    "MX": [
+      "0 freo.com.au."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx +ip4:208.116.17.34 include:spf.mysecurecloudhost.com +ip4:208.116.17.68 +ip4:203.210.102.129 +include:_spf.server-cpanel.com ~all\""
+    ],
+    "NS": [
+      "ns2.server-cpanel.com.",
+      "ns1.server-cpanel.com."
+    ],
+    "SOA": [
+      "ns1.server-cpanel.com. servers.mysecurecloudhost.com. 2026110300 3600 1800 1209600 86400"
+    ]
+  },
+  "fluxar.com.ar": {
+    "MX": [
+      "5 mx1.hostinger.com.",
+      "10 mx2.hostinger.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.mail.hostinger.com ~all\""
+    ],
+    "NS": [
+      "ns1.dns-parking.com.",
+      "ns2.dns-parking.com."
+    ],
+    "SOA": [
+      "ns1.dns-parking.com. dns.hostinger.com. 2026121001 10000 2400 604800 600"
+    ]
+  },
+  "redpants.jp": {
+    "MX": [
+      "1 smtp.google.com."
+    ],
+    "NS": [
+      "ns2nsw.name.com.",
+      "ns4dls.name.com.",
+      "ns1dhq.name.com.",
+      "ns3cfp.name.com."
+    ],
+    "SOA": [
+      "ns1.name.com. hostmaster.nsone.net. 1771459415 43200 7200 1209600 3600"
+    ]
+  },
+  "bata.edu.hu": {
+    "MX": [
+      "10 alt4.aspmx.l.google.com.",
+      "5 alt2.aspmx.l.google.com.",
+      "1 aspmx.l.google.com.",
+      "5 alt1.aspmx.l.google.com.",
+      "10 alt3.aspmx.l.google.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.einfra.hu ~all\"",
+      "\"google-site-verification=2IL-6DhVK8eFb_jKrpWp5O_b92fwGYyiMAhJFYnNsdw\"",
+      "\"google-site-verification=D8KHNpXGpGBdb1DA4qb8dMA4s-oHEaqaSqqyCjn0VmM\""
+    ],
+    "NS": [
+      "ns3.edu.hu.",
+      "ns1.edu.hu.",
+      "ns2.edu.hu."
+    ],
+    "SOA": [
+      "ns1.edu.hu. hostmaster.edu.hu. 2026121001 3600 3600 2592000 3600"
+    ]
+  },
+  "3-energie-klaas.de": {
+    "MX": [
+      "5 smtpin.rzone.de."
+    ],
+    "TXT": [
+      "\"ca3-6c411e918b1647cab85db9896007fc4e\""
+    ],
+    "NS": [
+      "docks05.rzone.de.",
+      "shades09.rzone.de."
+    ],
+    "SOA": [
+      "docks05.rzone.de. hostmaster.strato-rz.de. 2022030528 86400 7200 604800 300"
+    ]
+  },
+  "labdemo.com": {
+    "NS": [
+      "ns-1467.awsdns-55.org.",
+      "ns-549.awsdns-04.net.",
+      "ns-489.awsdns-61.com.",
+      "ns-1952.awsdns-52.co.uk."
+    ],
+    "SOA": [
+      "ns-549.awsdns-04.net. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  },
+  "1ststopsupply.com": {
+    "MX": [
+      "0 1ststopsupply-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:secureserver.net -all\"",
+      "\"NETORGFT5125524.onmicrosoft.com\""
+    ],
+    "NS": [
+      "ns71.domaincontrol.com.",
+      "ns72.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns71.domaincontrol.com. dns.jomax.net. 2024041502 28800 7200 604800 600"
+    ]
+  },
+  "celiabedilia.com": {
+    "CNAME": [
+      "www.celiabedilia.com."
+    ]
+  },
+  "davidloeppke.com": {
+    "NS": [
+      "dns1.sitezoogle.com.",
+      "dns2.sitezoogle.com."
+    ],
+    "SOA": [
+      "dns1.sitezoogle.com. info.sitezoogle.com. 2015121000 3600 600 1209600 3600"
+    ]
+  },
+  "wrinkle-pei.cz": {
+    "MX": [
+      "100 mailin2.wrinkle-pei.cz.",
+      "10 mailin1.wrinkle-pei.cz."
+    ],
+    "NS": [
+      "ns2.websupport.cz.",
+      "ns1.websupport.cz.",
+      "ns3.websupport.eu."
+    ],
+    "SOA": [
+      "ns1.websupport.cz. admin.websupport.cz. 1756674900 7200 2048 1048576 2560"
+    ]
+  },
+  "koniczynka.info.pl": {
+    "MX": [
+      "10 koniczynka.info.pl."
+    ],
+    "TXT": [
+      "\"v=spf1 mx a ~all\"",
+      "\"1fa0c5a5ea8fa9b159bad3d508ce4a5b2aa38f940c6c0de4c0a7e4004112c97\""
+    ],
+    "NS": [
+      "ns2.nazwa.pl.",
+      "ns1.nazwa.pl.",
+      "ns3.nazwa.pl."
+    ],
+    "SOA": [
+      "ns1.nazwa.pl. biuro.nazwa.pl. 2008133204 28800 7200 604800 86400"
+    ]
+  },
+  "footasylum.com": {
+    "MX": [
+      "10 eu-smtp-inbound-2.mimecast.com.",
+      "10 eu-smtp-inbound-1.mimecast.com."
+    ],
+    "TXT": [
+      "\"atlassian-domain-verification=3IzbN9il8srQyDFbWy/ayflkVyRMXdrbfra81mM0Pn199Z27jZxUa3ngQmA7wH9K\"",
+      "\"0ed1fe018ac3d5a781027f445e985bd1eeb2b52520\"",
+      "\"V2wblKLfaJk4XEfCxN67cx0V38K5cyz5sUYgcZBoXqPka7dCLeZzyZhGDHmxEuNd1hv5iVgFMO7JFfL8OKTXxA==\"",
+      "\"miro-verification=dbb1df28ede2ad95ddc0cff00b309f2a17c6a824\"",
+      "\"Validity-Domain-Verification=Mj9vw6Al/Id/xomfiDcS9TEiuzw=\"",
+      "\"google-site-verification=OQ2VYkAvxsk2SEvsKtEjQgXrmZwRdAuSTBxAZCogxM4\"",
+      "\"MS=ms88879697\"",
+      "\"0ed1fe018a0dd42760781f41ad871ba248a66a7e00\"",
+      "\"_qypmp5rmkpygs035rp8r4zsmcwbx0c7\"",
+      "\"apple-domain-verification=rqWwsVE5JHEhERAf\"",
+      "\"https://www.footasylum.com/images/FA-Black.svg\"",
+      "\"peoplexd-domain-verification=3E9427238EAF1F312E34\"",
+      "\"frr60p8d150sjx6sfb4rq8gkl9qflnp1\"",
+      "\"MS=6CFFC159294CF7770B98B8C74E65C88ACAA5D64A\"",
+      "\"facebook-domain-verification=7o1wt10mg2do6eqfc7g2ef1gqiejs9\"",
+      "\"google-site-verification=aEUU6WQxrcxBPFwswF9VVAbJOQfN3_fChNOCQCnyh9I\"",
+      "\"v=spf1 include:eu._netblocks.mimecast.com include:footasylum.gnatta.com ~all\""
+    ],
+    "NS": [
+      "ns1.ukfast.net.",
+      "ns0.ukfast.net."
+    ],
+    "SOA": [
+      "ns0.ukfast.net. support.ukfast.co.uk. 2026101501 7200 3600 604800 7200"
+    ]
+  },
+  "2agateway.com": {
+    "MX": [
+      "8 route1.mx.cloudflare.net.",
+      "44 route2.mx.cloudflare.net.",
+      "96 route3.mx.cloudflare.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:_spf.mx.cloudflare.net ~all\"",
+      "\"ca3-39da5837dfd643c7b95d46e0aff5f878\""
+    ],
+    "NS": [
+      "kara.ns.cloudflare.com.",
+      "kevin.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "kara.ns.cloudflare.com. dns.cloudflare.com. 2420213956 10000 2400 604800 1800"
+    ]
+  },
+  "ledestjernenstu.dk": {
+    "MX": [
+      "10 mx.simply.com."
+    ],
+    "TXT": [
+      "\"apple-domain-verification=fSJCFA9kssn04KgB\""
+    ],
+    "NS": [
+      "ns1.simply.com.",
+      "ns3.simply.com.",
+      "ns2.simply.com.",
+      "ns4.simply.com."
+    ],
+    "SOA": [
+      "ns1.simply.com. hostmaster.simply.com. 2026100100 14400 3600 1209600 3600"
+    ]
+  },
+  "1stlocksheathscouts.org.uk": {
+    "MX": [
+      "0 1stlocksheathscouts-org-uk.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.protection.outlook.com +a +mx +ip4:173.254.28.106 -all\"",
+      "\"MS=ms12797387\""
+    ],
+    "NS": [
+      "ns1.justhost.com.",
+      "ns2.justhost.com."
+    ],
+    "SOA": [
+      "NS1.JUSTHOST.COM. root.bluehost.COM. 126110816 10800 3600 604800 3600"
+    ]
+  },
+  "tamcconstruction.net": {
+    "MX": [
+      "10 mx1.emailsrvr.com."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx include:_spf.elasticemail.com ~all\""
+    ],
+    "NS": [
+      "ns-cloud-b2.googledomains.com.",
+      "ns-cloud-b3.googledomains.com.",
+      "ns-cloud-b4.googledomains.com.",
+      "ns-cloud-b1.googledomains.com."
+    ],
+    "SOA": [
+      "ns-cloud-b1.googledomains.com. cloud-dns-hostmaster.google.com. 7 21600 3600 259200 300"
+    ]
+  },
+  "abbikadabbisbakingco.com": {
+    "MX": [
+      "15 west.smtp.mx.exch083.serverdata.net.",
+      "15 east.smtp.mx.exch083.serverdata.net."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.serverdata.net ~all\""
+    ],
+    "NS": [
+      "dns040.c.register.com.",
+      "dns062.b.register.com.",
+      "dns083.d.register.com.",
+      "dns249.a.register.com."
+    ],
+    "SOA": [
+      "dns249.a.register.com. root.register.com. 2023032215 28800 7200 604800 3600"
+    ]
+  },
+  "herbalwise.ie": {
+    "MX": [
+      "10 mx0101.titan.email.",
+      "20 mx0102.titan.email."
+    ],
+    "TXT": [
+      "\"google-site-verification=x672Zdiir3QannUzWJAYkmWgxqNcV9AZMBC88KhoPpo\"",
+      "\"v=spf1 a include:spf.blacknight.ie  ~all\"",
+      "\"google-site-verification=L7b3AR46IDevOVPxWX7nKFJxABw1WNlEXqXO4txR8Bc\"",
+      "\"google-site-verification=vw5dgC-HKbOUpZQFEim4dEYFpBeO7FD1bmye8df-Q5A\""
+    ],
+    "NS": [
+      "ns1.blacknight.com.",
+      "ns4.blacknight.com.",
+      "ns3.blacknight.com.",
+      "ns2.blacknight.com."
+    ],
+    "SOA": [
+      "ns1.blacknight.com. hostmaster.blacknight.com. 1276285778 14400 7200 2419200 3600"
+    ]
+  },
+  "deepseass.com": {
+    "MX": [
+      "1 mx1.mail.ovh.net.",
+      "100 mx3.mail.ovh.net.",
+      "5 mx2.mail.ovh.net."
+    ],
+    "TXT": [
+      "\"1|www.deepseass.com\"",
+      "\"v=spf1 include:mx.ovh.com ~all\""
+    ],
+    "NS": [
+      "ns200.anycast.me.",
+      "dns200.anycast.me."
+    ],
+    "SOA": [
+      "dns200.anycast.me. tech.ovh.net. 2092331279 86400 3600 3600000 300"
+    ]
+  },
+  "aardvarkelectriccorp.com": {
+    "NS": [
+      "ns15.domaincontrol.com.",
+      "ns16.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns15.domaincontrol.com. dns.jomax.net. 2023072600 28800 7200 604800 600"
+    ]
+  },
+  "needaphysio.com": {
+    "MX": [
+      "0 mail.needaphysio.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=LPILmk2BvTjGv8Di4qVMJ9tnhL_6QhSAbWd2n_XQJI8\""
+    ],
+    "NS": [
+      "ns0.wixdns.net.",
+      "ns1.wixdns.net."
+    ],
+    "SOA": [
+      "ns1.wixdns.net. support.wix.com. 2026101809 10800 3600 1209600 3600"
+    ]
+  },
+  "thomasrosenbaum.com": {
+    "NS": [
+      "dns4.p01.nsone.net.",
+      "dns2.p01.nsone.net.",
+      "dns1.p01.nsone.net.",
+      "ns02.squarespacedns.com.",
+      "ns04.squarespacedns.com.",
+      "ns03.squarespacedns.com.",
+      "ns01.squarespacedns.com.",
+      "dns3.p01.nsone.net."
+    ],
+    "SOA": [
+      "dns1.p01.nsone.net. hostmaster.nsone.net. 1693519824 43200 7200 1209600 3600"
+    ]
+  },
+  "100wwcstlw.org": {
+    "TXT": [
+      "\"canva-domain-verify=d7753c1d-baf7-43ad-a1c8-d9071e57d5c1\""
+    ],
+    "NS": [
+      "ns2.worldnic.com.",
+      "ns1.worldnic.com."
+    ],
+    "SOA": [
+      "NS1.WORLDNIC.COM. namehost.WORLDNIC.COM. 126070915 10800 3600 604800 3600"
+    ]
+  },
+  "shapirolawfirm.com": {
+    "MX": [
+      "20 mx2-us1.ppe-hosted.com.",
+      "10 mx1-us1.ppe-hosted.com."
+    ],
+    "TXT": [
+      "\"NETORG506569.onmicrosoft.com\"",
+      "\"MS=ms10280321\"",
+      "\"v=spf1 a:dispatch-us.ppe-hosted.com include:secureserver.net -all\""
+    ],
+    "NS": [
+      "ns18.domaincontrol.com.",
+      "ns17.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns17.domaincontrol.com. dns.jomax.net. 2024112900 28800 7200 604800 3600"
+    ]
+  },
+  "joseph-herber.business.site": {
+    "CNAME": [
+      "www3.l.google.com."
+    ]
+  },
+  "arol.cl": {
+    "MX": [
+      "0 mx2.ihosting.cl.",
+      "0 mx1.ihosting.cl.",
+      "1 mx2.ihosting.cl.",
+      "1 mx1.ihosting.cl."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx +ip4:190.3.170.34 +include:_spf.ihosting.cl -all\""
+    ],
+    "NS": [
+      "ns1.ihosting.cl.",
+      "ns2.ihosting.cl."
+    ],
+    "SOA": [
+      "ns1.ihosting.cl. mesa_soporte.ihosting.cl. 2026101601 3600 7200 1209600 86400"
+    ]
+  },
+  "sindacatobadanti.it": {
+    "MX": [
+      "10 mx.sindacatobadanti.it."
+    ],
+    "TXT": [
+      "\"v=spf1 include:aruba.it ~all\""
+    ],
+    "NS": [
+      "dns4.arubadns.cz.",
+      "dns3.arubadns.net.",
+      "dns.technorail.com.",
+      "dns2.technorail.com."
+    ],
+    "SOA": [
+      "dns.technorail.com. hostmaster.sindacatobadanti.it. 2026020602 86400 7200 2592000 3600"
+    ]
+  },
+  "1stclairavewest.com": {
+    "NS": [
+      "ns15.domaincontrol.com.",
+      "ns16.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns15.domaincontrol.com. dns.jomax.net. 2023011700 28800 7200 604800 600"
+    ]
+  },
+  "lighthouseprc.org": {
+    "MX": [
+      "0 lighthouseprc-org.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"MS=ms90119607\"",
+      "\"google-site-verification=THcoa9lXIs5ZvIzwa_lpPrOwvmOOcKMzVzdAcrfvq4Y\"",
+      "\"v=spf1 ip4:47.21.212.202 include:spf.protection.outlook.com include:mailgun.org ~all\"",
+      "\"MS=ms10213972\""
+    ],
+    "NS": [
+      "zoe.ns.cloudflare.com.",
+      "will.ns.cloudflare.com."
+    ],
+    "SOA": [
+      "will.ns.cloudflare.com. dns.cloudflare.com. 2421181185 10000 2400 604800 1800"
+    ]
+  },
+  "5rcircleprocess.weebly.com": {},
+  "unitedveterinaryservice.com": {
+    "MX": [
+      "0 unitedveterinaryservice-com.mail.protection.outlook.com."
+    ],
+    "TXT": [
+      "\"v=spf1 include:spf.protection.outlook.com -all\"",
+      "\"include:spf.ess.barracudanetworks.com include:spf.protection.outlook.com -all\""
+    ],
+    "NS": [
+      "ns53.domaincontrol.com.",
+      "ns54.domaincontrol.com."
+    ],
+    "SOA": [
+      "ns53.domaincontrol.com. dns.jomax.net. 2026113000 28800 7200 604800 600"
+    ]
+  },
+  "construccionesyatecnicas.com": {
+    "MX": [
+      "10 mx01.ionos.es.",
+      "10 mx00.ionos.es."
+    ],
+    "NS": [
+      "ns1045.ui-dns.com.",
+      "ns1045.ui-dns.org.",
+      "ns1045.ui-dns.de.",
+      "ns1045.ui-dns.biz."
+    ],
+    "SOA": [
+      "ns1045.ui-dns.com. hostmaster.1und1.com. 2017060104 28800 7200 604800 600"
+    ]
+  },
+  "joburgheritage.org.za": {
+    "MX": [
+      "10 mx4558054186.spe.ucebox.co.za."
+    ],
+    "TXT": [
+      "\"v=spf1 +a +mx include:spf.aserv.co.za ~all\"",
+      "\"mailconf=https://envoy.aserv.co.za/mail/config-v1.1.xml\""
+    ],
+    "NS": [
+      "ns.otherdns.net.",
+      "ns.dns1.co.za.",
+      "ns.dns2.co.za.",
+      "ns.otherdns.com."
+    ],
+    "SOA": [
+      "ns.dns1.co.za. support.afrihost.com. 2022061701 28800 3600 2419200 86400"
+    ]
+  },
+  "bfnelson.it": {
+    "MX": [
+      "10 in.arubabusiness.it."
+    ],
+    "TXT": [
+      "\"v=spf1 a mx include:_spf.arubabusiness.it -all\"",
+      "\"google-site-verification=FwtJ_koOLI1zaxJ5iK1I1-RJV1qSL4bxIBE9WoXFYSU\""
+    ],
+    "NS": [
+      "ns.abdns.eu.",
+      "ns.abdns.biz.",
+      "ns.abdns.info."
+    ],
+    "SOA": [
+      "ns.abdns.biz. postmaster.arubabusiness.it. 2024100401 10800 3600 1209600 3600"
+    ]
+  },
+  "rivithead.com": {
+    "MX": [
+      "10 mail.rivithead.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=oT35uA3dTvC82_4H2d9ai0-gb2jCU9lvgOmjNctxprE\"",
+      "\"v=spf1 a mx -all\""
+    ],
+    "NS": [
+      "ns-989.awsdns-59.net.",
+      "ns-131.awsdns-16.com.",
+      "ns-1626.awsdns-11.co.uk.",
+      "ns-1061.awsdns-04.org."
+    ],
+    "SOA": [
+      "ns-1626.awsdns-11.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    ]
+  }
+}

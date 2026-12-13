@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright
 import json
-from rules import load_technologies
+from rules import load_technologies, as_list
 
 JS_CHECK = """
 (paths) => {
@@ -26,12 +26,62 @@ JS_CHECK = """
 }
 """
 
+DOM_CHECK = """
+(queries) => {
+    const found = {};
+    for (const q of queries) {
+        let el;
+        try { el = document.querySelector(q.selector); } catch (e) { continue; }
+        if (!el) continue;
+        const attributes = {};
+        for (const a of q.attributes) {
+            const v = el.getAttribute(a);
+            if (v !== null) attributes[a] = v;
+        }
+        const properties = {};
+        for (const p of q.properties) {
+            try {
+                if (p in el) {
+                    const v = el[p];
+                    properties[p] = (typeof v === 'string' || typeof v === 'number') ? String(v) : '';
+                }
+            } catch (e) {}
+        }
+        found[q.selector] = {
+            text: (el.textContent || '').slice(0, 500),
+            attributes: attributes,
+            properties: properties,
+        };
+    }
+    return found;
+}
+"""
+
+technologies = load_technologies()
 js_paths = set()
-for rule in load_technologies().values():
+for rule in technologies.values():
     for path in rule.get('js', {}):
         js_paths.add(path)
-js_paths =list(js_paths)
-print(len(js_paths))
+js_paths = list(js_paths)
+dom_queries = {}
+
+for rule in technologies.values():
+    dom = rule.get('dom')
+    if not dom:
+        continue
+
+    if isinstance(dom, (list, str)):
+        for selector in as_list(dom):
+            dom_queries.setdefault(selector, {'attributes': set(), 'properties': set()})
+    else:
+        for selector, checks in dom.items():
+            q = dom_queries.setdefault(selector, {'attributes': set(), 'properties': set()})
+            q['attributes'].update(checks.get('attributes', {}).keys())
+            q['properties'].update(checks.get('properties', {}).keys())
+
+dom_list = [{'selector': s, 'attributes': list(q['attributes']), 'properties': list(q['properties'])}
+            for s, q in dom_queries.items()]
+print(len(dom_list))
 
 with open('output/raw.json', encoding='utf-8') as f:
     raw = json.load(f)
@@ -55,9 +105,11 @@ with sync_playwright() as p:
 
             page.goto(site['final_url'], timeout=20000, wait_until='load')
             js_found = page.evaluate(JS_CHECK, js_paths)
+            dom_found = page.evaluate(DOM_CHECK, dom_list)
             browser_results[domain] = {
                 'requests': requests,
                 'js': js_found,
+                'dom' : dom_found,
                 'html': page.content(),
             }
         except Exception as e:
@@ -71,4 +123,5 @@ with open('output/browser.json', 'w', encoding='utf-8') as f:
     json.dump(browser_results, f, indent=2, ensure_ascii=False)
 
 print(len(browser_results))
+print(browser_results['avocatalinamanciu.ro'].get('dom'))
 print(sum(1 for v in browser_results.values() if 'error' in v))

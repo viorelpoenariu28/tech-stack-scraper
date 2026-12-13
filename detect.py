@@ -1,17 +1,11 @@
 import json
 import re
-from rules import load_technologies
+from rules import load_technologies, as_list
 
 technologies = load_technologies()
 
 with open('output/raw.json', encoding='utf-8') as f:
     raw = json.load(f)
-
-
-def as_list(value):
-    if isinstance(value, str):
-        return [value]
-    return value
 
 
 def split_pattern(pattern):
@@ -29,6 +23,19 @@ def get_version(m, tags):
             except (re.error, IndexError):
                 return None
     return None
+
+def match_value(pattern, value):
+    for p in as_list(pattern):
+        regex, tags = split_pattern(p)
+        if regex == '':
+            return True, None
+        try:
+            m = re.search(regex, value, re.IGNORECASE)
+        except re.error:
+            continue
+        if m:
+            return True, get_version(m, tags)
+    return False, None
 
 def detect_list(site, data_key, rule_key):
     found = {}
@@ -95,6 +102,57 @@ def detect_dict(site, key):
                     found[tech_name] = {'proof': proof, 'version': get_version(m, tags)}
     return found
 
+def detect_dns(dns_site):
+    found = {}
+    for tech_name, rule in technologies.items():
+        if 'dns' not in rule:
+            continue
+        for rtype, pattern in rule['dns'].items():
+            for record in dns_site.get(rtype, []):
+                record = record.strip('"')
+                ok, version = match_value(pattern, record)
+                if ok:
+                    found[tech_name] = {'proof': f'dns {rtype}: {record}', 'version': version}
+    return found
+
+def detect_dom(browser_site):
+    found = {}
+    dom_found = browser_site['dom']
+
+    for tech_name, rule in technologies.items():
+        dom = rule.get('dom')
+        if not dom:
+            continue
+
+        if isinstance(dom, (list, str)):
+            for selector in as_list(dom):
+                if selector in dom_found:
+                    found[tech_name] = {'proof': f'dom: {selector}', 'version': None}
+            continue
+
+        for selector, checks in dom.items():
+            if selector not in dom_found:
+                continue
+            el = dom_found[selector]
+
+            if 'exists' in checks:
+                found[tech_name] = {'proof': f'dom: {selector}', 'version': None}
+
+            if 'text' in checks:
+                ok, version = match_value(checks['text'], el['text'])
+                if ok:
+                    found[tech_name] = {'proof': f'dom: {selector} (text)', 'version': version}
+
+            for kind in ['attributes', 'properties']:
+                for name, pattern in checks.get(kind, {}).items():
+                    if name not in el[kind]:
+                        continue
+                    ok, version = match_value(pattern, el[kind][name])
+                    if ok:
+                        found[tech_name] = {'proof': f'dom: {selector} [{name}={el[kind][name][:100]}]',
+                                            'version': version}
+    return found
+
 def apply_implies(found):
     changed = True
 
@@ -137,19 +195,22 @@ def merge(*sources):
                 merged[name]['versions'].append(version)
     return merged
 
-
 with open('output/browser.json', encoding='utf-8') as f:
     browser_data = json.load(f)
 
+with open('output/dns.json', encoding='utf-8') as f:
+    dns_data = json.load(f)
+
 all_results = {}
 for domain, site in raw.items():
-    if 'error' in site:
-        continue
+    sources = []
 
-    sources = [detect_list(site, 'scripts', 'scriptSrc'),
+    if 'error' not in site:
+        sources.extend([detect_list(site, 'scripts', 'scriptSrc'),
                detect_list({'urls': [site['final_url']]}, 'urls', 'url'),
                detect_dict(site, 'headers'), detect_dict(site, 'meta'),
-               detect_dict(site, 'cookies'), detect_html(site)]
+               detect_dict(site, 'cookies'), detect_html(site)])
+
     browser_site = browser_data.get(domain)
     if browser_site and 'error' not in browser_site:
         sources.extend([
@@ -157,10 +218,14 @@ for domain, site in raw.items():
             detect_list(browser_site, 'requests', 'scriptSrc'),
             detect_list(browser_site, 'requests', 'xhr'),
             detect_html({'html': browser_site['html']}),
+            detect_dom(browser_site),
         ])
 
-    found = merge(*sources)
-    all_results[domain] = apply_implies(found)
+    dns_site = dns_data.get(domain)
+    if dns_site:
+        sources.append(detect_dns(dns_site))
+
+    all_results[domain] = apply_implies(merge(*sources))
 
 unique_technologies = set()
 for domain in all_results:
@@ -181,3 +246,21 @@ print(f"{'-' * 8} Elementor {'-' * 8}")
 print(all_results['avocatalinamanciu.ro']['Elementor'])
 print(f"{'-' * 8} jQuery {'-' * 8}")
 print(all_results['avocatalinamanciu.ro']['jQuery'])
+only_dom = set()
+for techs in all_results.values():
+    for name, info in techs.items():
+        if all(e.startswith('dom:') for e in info['evidence']):
+            only_dom.add(name)
+print(len(only_dom))
+print(sorted(only_dom))
+for name in ['WordPress Multisite', 'NightsBridge', 'Astro']:
+    for domain, techs in all_results.items():
+        if name in techs:
+            print(name, '|', domain, '|', techs[name]['evidence'])
+only_dns = set()
+for techs in all_results.values():
+    for name, info in techs.items():
+        if all(e.startswith('dns') for e in info['evidence']):
+            only_dns.add(name)
+print(len(only_dns))
+print(sorted(only_dns))
