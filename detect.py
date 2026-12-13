@@ -4,10 +4,6 @@ from rules import load_technologies, as_list
 
 technologies = load_technologies()
 
-with open('output/raw.json', encoding='utf-8') as f:
-    raw = json.load(f)
-
-
 def split_pattern(pattern):
     parts = pattern.split('\\;')
     regex = parts[0]
@@ -195,6 +191,9 @@ def merge(*sources):
                 merged[name]['versions'].append(version)
     return merged
 
+with open('output/raw.json', encoding='utf-8') as f:
+    raw = json.load(f)
+
 with open('output/browser.json', encoding='utf-8') as f:
     browser_data = json.load(f)
 
@@ -231,7 +230,6 @@ unique_technologies = set()
 for domain in all_results:
     techs = all_results[domain]
     for tech_name in techs:
-
         unique_technologies.add(tech_name)
 
 with open('output/technologies.json', 'w', encoding='utf-8') as f:
@@ -242,25 +240,3 @@ with open('output/unique_technologies.json', 'w', encoding='utf-8') as f:
 
 print(f"{'-' * 8} Unique techs: {len(unique_technologies)} {'-' * 8}")
 print(f"{'-' * 8} All results: {len(all_results)} {'-' * 8}")
-print(f"{'-' * 8} Elementor {'-' * 8}")
-print(all_results['avocatalinamanciu.ro']['Elementor'])
-print(f"{'-' * 8} jQuery {'-' * 8}")
-print(all_results['avocatalinamanciu.ro']['jQuery'])
-only_dom = set()
-for techs in all_results.values():
-    for name, info in techs.items():
-        if all(e.startswith('dom:') for e in info['evidence']):
-            only_dom.add(name)
-print(len(only_dom))
-print(sorted(only_dom))
-for name in ['WordPress Multisite', 'NightsBridge', 'Astro']:
-    for domain, techs in all_results.items():
-        if name in techs:
-            print(name, '|', domain, '|', techs[name]['evidence'])
-only_dns = set()
-for techs in all_results.values():
-    for name, info in techs.items():
-        if all(e.startswith('dns') for e in info['evidence']):
-            only_dns.add(name)
-print(len(only_dns))
-print(sorted(only_dns))

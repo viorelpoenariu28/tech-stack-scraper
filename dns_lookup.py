@@ -1,5 +1,6 @@
 import json
 import dns.resolver
+import dns.exception
 import pandas as pd
 
 df = pd.read_parquet('domains.parquet')
@@ -14,7 +15,7 @@ for domain in domains:
         try:
             answers = dns.resolver.resolve(domain, rtype, lifetime=5)
             records[rtype] = [r.to_text() for r in answers]
-        except Exception:
+        except dns.exception.DNSException:
             pass
     dns_results[domain] = records
     print(domain, list(records.keys()))

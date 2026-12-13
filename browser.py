@@ -1,4 +1,4 @@
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, Error as PlaywrightError
 import json
 from rules import load_technologies, as_list
 
@@ -112,7 +112,7 @@ with sync_playwright() as p:
                 'dom' : dom_found,
                 'html': page.content(),
             }
-        except Exception as e:
+        except PlaywrightError as e:
             browser_results[domain] = {'error': repr(e)}
 
         page.close()
@@ -123,5 +123,3 @@ with open('output/browser.json', 'w', encoding='utf-8') as f:
     json.dump(browser_results, f, indent=2, ensure_ascii=False)
 
 print(len(browser_results))
-print(browser_results['avocatalinamanciu.ro'].get('dom'))
-print(sum(1 for v in browser_results.values() if 'error' in v))

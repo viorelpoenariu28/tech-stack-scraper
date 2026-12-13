@@ -5,9 +5,7 @@ import pandas as pd
 
 
 df = pd.read_parquet('domains.parquet')
-print(df.columns)
 domains =df['root_domain'].tolist()
-urls = ['https://' + d for d in domains]
 VARIANTS = ['https://{}', 'https://www.{}', 'http://{}']
 
 class VioSpider(scrapy.Spider):
@@ -26,7 +24,6 @@ class VioSpider(scrapy.Spider):
         domain = failure.request.cb_kwargs['domain']
         attempt = failure.request.cb_kwargs['attempt']
 
-        # dacă mai am variante de încercat, trimit următoarea
         if attempt + 1 < len(VARIANTS):
             next_url = VARIANTS[attempt + 1].format(domain)
             yield scrapy.Request(
@@ -36,12 +33,10 @@ class VioSpider(scrapy.Spider):
                 cb_kwargs={'domain': domain, 'attempt': attempt + 1},
                 dont_filter=True,
             )
-        # altfel, am epuizat variantele: salvez eroarea
         else:
             results[domain] = {'error': repr(failure.value)}
 
-    def parse(self, response, domain, attempt) :
-        generator = response.css('meta[name="generator"]::attr(content)').get()
+    def parse(self, response, domain, attempt):
         scripts = response.css('script::attr(src)').getall()
         links = response.css('link::attr(href)').getall()
         headers = response.headers.to_unicode_dict()
@@ -61,20 +56,19 @@ class VioSpider(scrapy.Spider):
             if name and content:
                 metas[name.lower()] = content
 
-        results[domain] ={
+        results[domain] = {
             'html' : response.text,
             'scripts' : scripts,
             'links' : links,
-            'generator' : generator,
             'headers': dict(headers),
-            "meta" : metas,
+            'meta' : metas,
             'cookies': cookies,
             'final_url' : response.url
         }
 
 results ={}
 
-process = CrawlerProcess(settings={'LOG_LEVEL': 'INFO',
+process = CrawlerProcess(settings={'LOG_LEVEL': 'WARNING',
                                    'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
                                    'DOWNLOAD_TIMEOUT': 15,
                                    'DNS_TIMEOUT': 10,
